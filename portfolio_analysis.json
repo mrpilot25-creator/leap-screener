@@ -1,20 +1,20 @@
 {
   "meta": {
-    "generated_at": "2026-12-02T10:05:24.518416Z"
+    "generated_at": "2026-12-03T14:29:22.089503Z"
   },
   "portfolio_analysis": {
-    "total_tickers": 84,
+    "total_tickers": 86,
     "sector_breakdown": {
-      "Technology": 34.5,
-      "Energy": 10.7,
-      "Communication Services": 6.0,
-      "Utilities": 7.1,
-      "Industrials": 11.9,
-      "Financial Services": 9.5,
-      "Real Estate": 3.6,
-      "Healthcare": 7.1,
-      "Basic Materials": 4.8,
-      "Consumer Cyclical": 3.6,
+      "Technology": 34.9,
+      "Basic Materials": 4.7,
+      "Energy": 10.5,
+      "Utilities": 7.0,
+      "Communication Services": 7.0,
+      "Real Estate": 3.5,
+      "Industrials": 11.6,
+      "Financial Services": 9.3,
+      "Healthcare": 7.0,
+      "Consumer Cyclical": 3.5,
       "Consumer Defensive": 1.2
     },
     "concentrated_sectors": [
@@ -22,7 +22,7 @@
     ],
     "avg_portfolio_beta": 1.05,
     "avg_analyst_upside_pct": 23.4,
-    "avg_div_yield_pct": 1.31,
+    "avg_div_yield_pct": 1.32,
     "high_short_interest_tickers": [
       "CHTR",
       "ON"
