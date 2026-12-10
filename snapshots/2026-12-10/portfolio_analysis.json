@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "generated_at": "2026-12-10T02:23:01.585794Z"
+  },
+  "portfolio_analysis": {
+    "total_tickers": 8,
+    "sector_breakdown": {
+      "Technology": 12.5,
+      "Utilities": 25.0,
+      "Energy": 12.5,
+      "Industrials": 25.0,
+      "Real Estate": 12.5,
+      "Financial Services": 12.5
+    },
+    "concentrated_sectors": [],
+    "avg_portfolio_beta": 0.96,
+    "avg_analyst_upside_pct": 22.0,
+    "avg_div_yield_pct": 1.42,
+    "high_short_interest_tickers": []
+  }
+}

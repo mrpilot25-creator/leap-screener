@@ -1,0 +1,998 @@
+{
+  "meta": {
+    "generated_at": "2026-12-10T02:23:07.197445Z",
+    "training_years": 4,
+    "validation_years": 2,
+    "n_simulations": 5500,
+    "atm_strike_mode": true,
+    "risk_free_rate_pct": 3.88,
+    "tickers_backtested": 8,
+    "entry_signal": "composite_score (best option per ticker, all passing tickers)"
+  },
+  "backtest_results": [
+    {
+      "symbol": "WDC",
+      "strike": 54.38,
+      "screener_strike": 320.0,
+      "atm_mode": true,
+      "entry_score": 51.21,
+      "entry_price": 54.38,
+      "div_yield_pct": 0.35,
+      "training_years": 4,
+      "validation_years": 2,
+      "n_simulations": 5500,
+      "calibration": {
+        "annualised_mu_pct": 15.0,
+        "mu_recent_2yr_raw_pct": 37.33,
+        "mu_after_anchor_pct": 26.4,
+        "drift_method": "recent_2yr + 60pct_longrun_anchor + 15pct_cap",
+        "dividend_yield_pct": 0.35,
+        "training_sigma_pct": 48.88,
+        "ewma_sigma_pct": 39.33,
+        "validation_sigma_pct": 71.7,
+        "blended_sigma_pct": 64.15,
+        "coverage_correction_ratio": 1.1085,
+        "in_sample_coverage_pct": 99.8,
+        "risk_free_rate_pct": 3.88,
+        "calibration_method": "recent_drift + longrun_anchor + ewma_vol + coverage_correction"
+      },
+      "reality_check": {
+        "actual_terminal_price": 315.12,
+        "median_simulated_terminal": 47.52,
+        "sim_terminal_5th_pct": 10.57,
+        "sim_terminal_95th_pct": 211.42,
+        "terminal_price_error_pct": -84.92,
+        "sim_avg_max_drawdown_pct": -64.73,
+        "actual_max_drawdown_pct": -65.0,
+        "drawdown_error_pct": 0.42,
+        "reality_iv_used_pct": 74.7,
+        "reality_option_premium": 22.89
+      },
+      "greek_attribution": {
+        "greek_timeline": [
+          {
+            "years_to_expiry": 2.0,
+            "option_price": 20.14,
+            "delta": 0.6976,
+            "gamma": 0.006973,
+            "theta_daily": -0.0132,
+            "vega_per_1pct_iv": 0.2646,
+            "rho_per_1pct_rate": 0.3559
+          },
+          {
+            "years_to_expiry": 1.0,
+            "option_price": 14.36,
+            "delta": 0.6442,
+            "gamma": 0.010619,
+            "theta_daily": -0.0196,
+            "vega_per_1pct_iv": 0.2015,
+            "rho_per_1pct_rate": 0.2068
+          },
+          {
+            "years_to_expiry": 0.25,
+            "option_price": 7.13,
+            "delta": 0.574,
+            "gamma": 0.022452,
+            "theta_daily": -0.0397,
+            "vega_per_1pct_iv": 0.1065,
+            "rho_per_1pct_rate": 0.0602
+          }
+        ],
+        "cumulative_theta_cost": 11.94,
+        "return_checkpoints": [
+          {
+            "months_elapsed": 6,
+            "stock_price_for_100pct_return": 83.99,
+            "pct_above_entry_price": 54.4
+          },
+          {
+            "months_elapsed": 12,
+            "stock_price_for_100pct_return": 87.87,
+            "pct_above_entry_price": 61.6
+          },
+          {
+            "months_elapsed": 18,
+            "stock_price_for_100pct_return": 92.03,
+            "pct_above_entry_price": 69.2
+          }
+        ]
+      },
+      "residual_variance_report": {
+        "entry_price": 54.38,
+        "strike": 54.38,
+        "projected_entry_premium": 20.14,
+        "reality_premium": 22.89,
+        "p_itm_pct": 44.4,
+        "p_otm_pct": 55.6,
+        "expected_payoff_if_itm": 72.98,
+        "expected_value_ev": 21.17,
+        "ev_positive": "True",
+        "residual_variance": 71609.76,
+        "pct_actual_within_90_band": 45.0,
+        "terminal_price_error_pct": -84.92,
+        "drawdown_error_pct": 0.42,
+        "kelly_criterion_pct": 14.5
+      },
+      "returns_analysis": {
+        "entry_premium": 20.14,
+        "target_value_100pct": 40.29,
+        "sim_pct_paths_hit_100": 54.3,
+        "sim_median_day_hit_100": 105,
+        "sim_earliest_day_hit_100": 8,
+        "sim_latest_day_hit_100": 502,
+        "sim_median_max_return_pct": 119.6,
+        "sim_avg_max_return_pct": 272.7,
+        "sim_top10pct_max_return": 681.2,
+        "sim_bottom10pct_max_return": 9.6,
+        "actual_hit_100": true,
+        "actual_day_hit_100": 185,
+        "actual_max_return_pct": 3331.3,
+        "actual_max_return_day": 383,
+        "actual_terminal_option_value": 260.75,
+        "actual_terminal_return_pct": 1194.4
+      },
+      "status": "ok"
+    },
+    {
+      "symbol": "VST",
+      "strike": 159.47,
+      "screener_strike": 135.0,
+      "atm_mode": true,
+      "entry_score": 51.4,
+      "entry_price": 159.47,
+      "div_yield_pct": 0.54,
+      "training_years": 4,
+      "validation_years": 2,
+      "n_simulations": 5500,
+      "calibration": {
+        "annualised_mu_pct": 15.0,
+        "mu_recent_2yr_raw_pct": 91.94,
+        "mu_after_anchor_pct": 59.16,
+        "drift_method": "recent_2yr + 60pct_longrun_anchor + 15pct_cap",
+        "dividend_yield_pct": 0.54,
+        "training_sigma_pct": 43.95,
+        "ewma_sigma_pct": 63.56,
+        "validation_sigma_pct": 61.75,
+        "blended_sigma_pct": 55.87,
+        "coverage_correction_ratio": 1.1058,
+        "in_sample_coverage_pct": 99.5,
+        "risk_free_rate_pct": 3.88,
+        "calibration_method": "recent_drift + longrun_anchor + ewma_vol + coverage_correction"
+      },
+      "reality_check": {
+        "actual_terminal_price": 137.04,
+        "median_simulated_terminal": 154.37,
+        "sim_terminal_5th_pct": 41.68,
+        "sim_terminal_95th_pct": 566.45,
+        "terminal_price_error_pct": 12.64,
+        "sim_avg_max_drawdown_pct": -58.78,
+        "actual_max_drawdown_pct": -48.8,
+        "drawdown_error_pct": -20.44,
+        "reality_iv_used_pct": 64.75,
+        "reality_option_premium": 59.1
+      },
+      "greek_attribution": {
+        "greek_timeline": [
+          {
+            "years_to_expiry": 2.0,
+            "option_price": 52.15,
+            "delta": 0.6768,
+            "gamma": 0.002792,
+            "theta_daily": -0.0347,
+            "vega_per_1pct_iv": 0.7933,
+            "rho_per_1pct_rate": 1.1157
+          },
+          {
+            "years_to_expiry": 1.0,
+            "option_price": 36.99,
+            "delta": 0.6293,
+            "gamma": 0.004205,
+            "theta_daily": -0.051,
+            "vega_per_1pct_iv": 0.5974,
+            "rho_per_1pct_rate": 0.6337
+          },
+          {
+            "years_to_expiry": 0.25,
+            "option_price": 18.29,
+            "delta": 0.5665,
+            "gamma": 0.008816,
+            "theta_daily": -0.1022,
+            "vega_per_1pct_iv": 0.3131,
+            "rho_per_1pct_rate": 0.1802
+          }
+        ],
+        "cumulative_theta_cost": 31.26,
+        "return_checkpoints": [
+          {
+            "months_elapsed": 6,
+            "stock_price_for_100pct_return": 237.45,
+            "pct_above_entry_price": 48.9
+          },
+          {
+            "months_elapsed": 12,
+            "stock_price_for_100pct_return": 247.26,
+            "pct_above_entry_price": 55.1
+          },
+          {
+            "months_elapsed": 18,
+            "stock_price_for_100pct_return": 257.49,
+            "pct_above_entry_price": 61.5
+          }
+        ]
+      },
+      "residual_variance_report": {
+        "entry_price": 159.47,
+        "strike": 159.47,
+        "projected_entry_premium": 52.15,
+        "reality_premium": 59.1,
+        "p_itm_pct": 48.5,
+        "p_otm_pct": 51.5,
+        "expected_payoff_if_itm": 180.24,
+        "expected_value_ev": 60.66,
+        "ev_positive": "True",
+        "residual_variance": 300.3289,
+        "pct_actual_within_90_band": 99.6,
+        "terminal_price_error_pct": 12.64,
+        "drawdown_error_pct": -20.44,
+        "kelly_criterion_pct": 16.8
+      },
+      "returns_analysis": {
+        "entry_premium": 52.15,
+        "target_value_100pct": 104.29,
+        "sim_pct_paths_hit_100": 55.8,
+        "sim_median_day_hit_100": 112,
+        "sim_earliest_day_hit_100": 9,
+        "sim_latest_day_hit_100": 501,
+        "sim_median_max_return_pct": 124.9,
+        "sim_avg_max_return_pct": 264.0,
+        "sim_top10pct_max_return": 657.4,
+        "sim_bottom10pct_max_return": 10.6,
+        "actual_hit_100": false,
+        "actual_day_hit_100": null,
+        "actual_max_return_pct": 58.4,
+        "actual_max_return_day": 197,
+        "actual_terminal_option_value": 0.01,
+        "actual_terminal_return_pct": -100.0
+      },
+      "status": "ok"
+    },
+    {
+      "symbol": "XOM",
+      "strike": 107.39,
+      "screener_strike": 165.0,
+      "atm_mode": true,
+      "entry_score": 51.39,
+      "entry_price": 107.39,
+      "div_yield_pct": 4.2,
+      "training_years": 4,
+      "validation_years": 2,
+      "n_simulations": 5500,
+      "calibration": {
+        "annualised_mu_pct": 3.88,
+        "mu_recent_2yr_raw_pct": 4.8,
+        "mu_after_anchor_pct": 6.88,
+        "drift_method": "recent_2yr + 60pct_longrun_anchor + 15pct_cap",
+        "dividend_yield_pct": 4.2,
+        "training_sigma_pct": 34.42,
+        "ewma_sigma_pct": 20.07,
+        "validation_sigma_pct": 25.41,
+        "blended_sigma_pct": 27.55,
+        "coverage_correction_ratio": 0.919,
+        "in_sample_coverage_pct": 82.7,
+        "risk_free_rate_pct": 3.88,
+        "calibration_method": "recent_drift + longrun_anchor + ewma_vol + coverage_correction"
+      },
+      "reality_check": {
+        "actual_terminal_price": 163.31,
+        "median_simulated_terminal": 106.5,
+        "sim_terminal_5th_pct": 55.85,
+        "sim_terminal_95th_pct": 202.17,
+        "terminal_price_error_pct": -34.79,
+        "sim_avg_max_drawdown_pct": -36.29,
+        "actual_max_drawdown_pct": -20.11,
+        "drawdown_error_pct": -80.43,
+        "reality_iv_used_pct": 28.41,
+        "reality_option_premium": 15.46
+      },
+      "greek_attribution": {
+        "greek_timeline": [
+          {
+            "years_to_expiry": 2.0,
+            "option_price": 14.98,
+            "delta": 0.5248,
+            "gamma": 0.00863,
+            "theta_daily": -0.0083,
+            "vega_per_1pct_iv": 0.5483,
+            "rho_per_1pct_rate": 0.8275
+          },
+          {
+            "years_to_expiry": 1.0,
+            "option_price": 11.13,
+            "delta": 0.5276,
+            "gamma": 0.012829,
+            "theta_daily": -0.0137,
+            "vega_per_1pct_iv": 0.4075,
+            "rho_per_1pct_rate": 0.4552
+          },
+          {
+            "years_to_expiry": 0.25,
+            "option_price": 5.79,
+            "delta": 0.5197,
+            "gamma": 0.026638,
+            "theta_daily": -0.0308,
+            "vega_per_1pct_iv": 0.2116,
+            "rho_per_1pct_rate": 0.125
+          }
+        ],
+        "cumulative_theta_cost": 8.01,
+        "return_checkpoints": [
+          {
+            "months_elapsed": 6,
+            "stock_price_for_100pct_return": 133.34,
+            "pct_above_entry_price": 24.2
+          },
+          {
+            "months_elapsed": 12,
+            "stock_price_for_100pct_return": 135.17,
+            "pct_above_entry_price": 25.9
+          },
+          {
+            "months_elapsed": 18,
+            "stock_price_for_100pct_return": 136.95,
+            "pct_above_entry_price": 27.5
+          }
+        ]
+      },
+      "residual_variance_report": {
+        "entry_price": 107.39,
+        "strike": 107.39,
+        "projected_entry_premium": 14.98,
+        "reality_premium": 15.46,
+        "p_itm_pct": 49.1,
+        "p_otm_pct": 50.9,
+        "expected_payoff_if_itm": 43.6,
+        "expected_value_ev": 13.78,
+        "ev_positive": "True",
+        "residual_variance": 3227.3761,
+        "pct_actual_within_90_band": 100.0,
+        "terminal_price_error_pct": -34.79,
+        "drawdown_error_pct": -80.43,
+        "kelly_criterion_pct": 15.8
+      },
+      "returns_analysis": {
+        "entry_premium": 14.98,
+        "target_value_100pct": 29.97,
+        "sim_pct_paths_hit_100": 53.5,
+        "sim_median_day_hit_100": 133,
+        "sim_earliest_day_hit_100": 10,
+        "sim_latest_day_hit_100": 503,
+        "sim_median_max_return_pct": 114.8,
+        "sim_avg_max_return_pct": 204.6,
+        "sim_top10pct_max_return": 515.7,
+        "sim_bottom10pct_max_return": 10.0,
+        "actual_hit_100": true,
+        "actual_day_hit_100": 286,
+        "actual_max_return_pct": 425.2,
+        "actual_max_return_day": 476,
+        "actual_terminal_option_value": 55.92,
+        "actual_terminal_return_pct": 273.2
+      },
+      "status": "ok"
+    },
+    {
+      "symbol": "UNP",
+      "strike": 223.75,
+      "screener_strike": 290.0,
+      "atm_mode": true,
+      "entry_score": 42.04,
+      "entry_price": 223.75,
+      "div_yield_pct": 2.5,
+      "training_years": 4,
+      "validation_years": 2,
+      "n_simulations": 5500,
+      "calibration": {
+        "annualised_mu_pct": 3.88,
+        "mu_recent_2yr_raw_pct": -1.69,
+        "mu_after_anchor_pct": 2.99,
+        "drift_method": "recent_2yr + 60pct_longrun_anchor + 15pct_cap",
+        "dividend_yield_pct": 2.5,
+        "training_sigma_pct": 27.64,
+        "ewma_sigma_pct": 25.05,
+        "validation_sigma_pct": 22.85,
+        "blended_sigma_pct": 20.82,
+        "coverage_correction_ratio": 1.0996,
+        "in_sample_coverage_pct": 99.0,
+        "risk_free_rate_pct": 3.88,
+        "calibration_method": "recent_drift + longrun_anchor + ewma_vol + coverage_correction"
+      },
+      "reality_check": {
+        "actual_terminal_price": 293.05,
+        "median_simulated_terminal": 229.8,
+        "sim_terminal_5th_pct": 141.09,
+        "sim_terminal_95th_pct": 373.0,
+        "terminal_price_error_pct": -21.58,
+        "sim_avg_max_drawdown_pct": -28.2,
+        "actual_max_drawdown_pct": -17.69,
+        "drawdown_error_pct": -59.45,
+        "reality_iv_used_pct": 25.85,
+        "reality_option_premium": 33.43
+      },
+      "greek_attribution": {
+        "greek_timeline": [
+          {
+            "years_to_expiry": 2.0,
+            "option_price": 27.57,
+            "delta": 0.5661,
+            "gamma": 0.005596,
+            "theta_daily": -0.0185,
+            "vega_per_1pct_iv": 1.1664,
+            "rho_per_1pct_rate": 1.982
+          },
+          {
+            "years_to_expiry": 1.0,
+            "option_price": 19.5,
+            "delta": 0.5536,
+            "gamma": 0.008234,
+            "theta_daily": -0.0271,
+            "vega_per_1pct_iv": 0.858,
+            "rho_per_1pct_rate": 1.0436
+          },
+          {
+            "years_to_expiry": 0.25,
+            "option_price": 9.6,
+            "delta": 0.5306,
+            "gamma": 0.016963,
+            "theta_daily": -0.0539,
+            "vega_per_1pct_iv": 0.4419,
+            "rho_per_1pct_rate": 0.2728
+          }
+        ],
+        "cumulative_theta_cost": 16.63,
+        "return_checkpoints": [
+          {
+            "months_elapsed": 6,
+            "stock_price_for_100pct_return": 269.06,
+            "pct_above_entry_price": 20.3
+          },
+          {
+            "months_elapsed": 12,
+            "stock_price_for_100pct_return": 273.17,
+            "pct_above_entry_price": 22.1
+          },
+          {
+            "months_elapsed": 18,
+            "stock_price_for_100pct_return": 276.96,
+            "pct_above_entry_price": 23.8
+          }
+        ]
+      },
+      "residual_variance_report": {
+        "entry_price": 223.75,
+        "strike": 223.75,
+        "projected_entry_premium": 27.57,
+        "reality_premium": 33.43,
+        "p_itm_pct": 53.8,
+        "p_otm_pct": 46.2,
+        "expected_payoff_if_itm": 67.56,
+        "expected_value_ev": 23.61,
+        "ev_positive": "True",
+        "residual_variance": 4000.5625,
+        "pct_actual_within_90_band": 100.0,
+        "terminal_price_error_pct": -21.58,
+        "drawdown_error_pct": -59.45,
+        "kelly_criterion_pct": 17.5
+      },
+      "returns_analysis": {
+        "entry_premium": 27.57,
+        "target_value_100pct": 55.13,
+        "sim_pct_paths_hit_100": 51.3,
+        "sim_median_day_hit_100": 148,
+        "sim_earliest_day_hit_100": 12,
+        "sim_latest_day_hit_100": 503,
+        "sim_median_max_return_pct": 105.8,
+        "sim_avg_max_return_pct": 170.9,
+        "sim_top10pct_max_return": 416.9,
+        "sim_bottom10pct_max_return": 9.7,
+        "actual_hit_100": true,
+        "actual_day_hit_100": 392,
+        "actual_max_return_pct": 205.8,
+        "actual_max_return_day": 430,
+        "actual_terminal_option_value": 69.32,
+        "actual_terminal_return_pct": 151.5
+      },
+      "status": "ok"
+    },
+    {
+      "symbol": "WELL",
+      "strike": 129.44,
+      "screener_strike": 260.0,
+      "atm_mode": true,
+      "entry_score": 42.14,
+      "entry_price": 129.44,
+      "div_yield_pct": 2.43,
+      "training_years": 4,
+      "validation_years": 2,
+      "n_simulations": 5500,
+      "calibration": {
+        "annualised_mu_pct": 15.0,
+        "mu_recent_2yr_raw_pct": 35.04,
+        "mu_after_anchor_pct": 25.02,
+        "drift_method": "recent_2yr + 60pct_longrun_anchor + 15pct_cap",
+        "dividend_yield_pct": 2.43,
+        "training_sigma_pct": 40.48,
+        "ewma_sigma_pct": 22.05,
+        "validation_sigma_pct": 22.51,
+        "blended_sigma_pct": 24.32,
+        "coverage_correction_ratio": 0.9252,
+        "in_sample_coverage_pct": 83.3,
+        "risk_free_rate_pct": 3.88,
+        "calibration_method": "recent_drift + longrun_anchor + ewma_vol + coverage_correction"
+      },
+      "reality_check": {
+        "actual_terminal_price": 252.41,
+        "median_simulated_terminal": 163.24,
+        "sim_terminal_5th_pct": 92.32,
+        "sim_terminal_95th_pct": 287.47,
+        "terminal_price_error_pct": -35.33,
+        "sim_avg_max_drawdown_pct": -27.49,
+        "actual_max_drawdown_pct": -12.99,
+        "drawdown_error_pct": -111.65,
+        "reality_iv_used_pct": 25.51,
+        "reality_option_premium": 19.22
+      },
+      "greek_attribution": {
+        "greek_timeline": [
+          {
+            "years_to_expiry": 2.0,
+            "option_price": 18.42,
+            "delta": 0.5726,
+            "gamma": 0.00826,
+            "theta_daily": -0.0122,
+            "vega_per_1pct_iv": 0.6732,
+            "rho_per_1pct_rate": 1.1141
+          },
+          {
+            "years_to_expiry": 1.0,
+            "option_price": 13.07,
+            "delta": 0.5582,
+            "gamma": 0.012167,
+            "theta_daily": -0.018,
+            "vega_per_1pct_iv": 0.4958,
+            "rho_per_1pct_rate": 0.5918
+          },
+          {
+            "years_to_expiry": 0.25,
+            "option_price": 6.46,
+            "delta": 0.5329,
+            "gamma": 0.025088,
+            "theta_daily": -0.0361,
+            "vega_per_1pct_iv": 0.2556,
+            "rho_per_1pct_rate": 0.1563
+          }
+        ],
+        "cumulative_theta_cost": 11.02,
+        "return_checkpoints": [
+          {
+            "months_elapsed": 6,
+            "stock_price_for_100pct_return": 159.58,
+            "pct_above_entry_price": 23.3
+          },
+          {
+            "months_elapsed": 12,
+            "stock_price_for_100pct_return": 162.37,
+            "pct_above_entry_price": 25.4
+          },
+          {
+            "months_elapsed": 18,
+            "stock_price_for_100pct_return": 164.97,
+            "pct_above_entry_price": 27.4
+          }
+        ]
+      },
+      "residual_variance_report": {
+        "entry_price": 129.44,
+        "strike": 129.44,
+        "projected_entry_premium": 18.42,
+        "reality_premium": 19.22,
+        "p_itm_pct": 75.8,
+        "p_otm_pct": 24.2,
+        "expected_payoff_if_itm": 65.78,
+        "expected_value_ev": 45.4,
+        "ev_positive": "True",
+        "residual_variance": 7951.2889,
+        "pct_actual_within_90_band": 100.0,
+        "terminal_price_error_pct": -35.33,
+        "drawdown_error_pct": -111.65,
+        "kelly_criterion_pct": 25.0
+      },
+      "returns_analysis": {
+        "entry_premium": 18.42,
+        "target_value_100pct": 36.83,
+        "sim_pct_paths_hit_100": 71.9,
+        "sim_median_day_hit_100": 144,
+        "sim_earliest_day_hit_100": 11,
+        "sim_latest_day_hit_100": 503,
+        "sim_median_max_return_pct": 220.3,
+        "sim_avg_max_return_pct": 302.8,
+        "sim_top10pct_max_return": 681.1,
+        "sim_bottom10pct_max_return": 24.9,
+        "actual_hit_100": true,
+        "actual_day_hit_100": 159,
+        "actual_max_return_pct": 579.0,
+        "actual_max_return_day": 501,
+        "actual_terminal_option_value": 122.97,
+        "actual_terminal_return_pct": 567.7
+      },
+      "status": "ok"
+    },
+    {
+      "symbol": "V",
+      "strike": 305.31,
+      "screener_strike": 440.0,
+      "atm_mode": true,
+      "entry_score": 37.98,
+      "entry_price": 305.31,
+      "div_yield_pct": 0.67,
+      "training_years": 4,
+      "validation_years": 2,
+      "n_simulations": 5500,
+      "calibration": {
+        "annualised_mu_pct": 15.0,
+        "mu_recent_2yr_raw_pct": 20.28,
+        "mu_after_anchor_pct": 16.17,
+        "drift_method": "recent_2yr + 60pct_longrun_anchor + 15pct_cap",
+        "dividend_yield_pct": 0.67,
+        "training_sigma_pct": 27.85,
+        "ewma_sigma_pct": 17.52,
+        "validation_sigma_pct": 22.57,
+        "blended_sigma_pct": 20.34,
+        "coverage_correction_ratio": 1.1049,
+        "in_sample_coverage_pct": 99.4,
+        "risk_free_rate_pct": 3.88,
+        "calibration_method": "recent_drift + longrun_anchor + ewma_vol + coverage_correction"
+      },
+      "reality_check": {
+        "actual_terminal_price": 439.72,
+        "median_simulated_terminal": 392.5,
+        "sim_terminal_5th_pct": 243.69,
+        "sim_terminal_95th_pct": 630.09,
+        "terminal_price_error_pct": -10.74,
+        "sim_avg_max_drawdown_pct": -22.5,
+        "actual_max_drawdown_pct": -20.38,
+        "drawdown_error_pct": -10.4,
+        "reality_iv_used_pct": 25.57,
+        "reality_option_premium": 51.9
+      },
+      "greek_attribution": {
+        "greek_timeline": [
+          {
+            "years_to_expiry": 2.0,
+            "option_price": 43.58,
+            "delta": 0.6347,
+            "gamma": 0.00419,
+            "theta_daily": -0.0346,
+            "vega_per_1pct_iv": 1.5889,
+            "rho_per_1pct_rate": 3.0042
+          },
+          {
+            "years_to_expiry": 1.0,
+            "option_price": 29.27,
+            "delta": 0.5984,
+            "gamma": 0.00617,
+            "theta_daily": -0.0456,
+            "vega_per_1pct_iv": 1.1698,
+            "rho_per_1pct_rate": 1.5343
+          },
+          {
+            "years_to_expiry": 0.25,
+            "option_price": 13.57,
+            "delta": 0.5507,
+            "gamma": 0.012719,
+            "theta_daily": -0.0806,
+            "vega_per_1pct_iv": 0.6029,
+            "rho_per_1pct_rate": 0.3864
+          }
+        ],
+        "cumulative_theta_cost": 29.25,
+        "return_checkpoints": [
+          {
+            "months_elapsed": 6,
+            "stock_price_for_100pct_return": 372.02,
+            "pct_above_entry_price": 21.8
+          },
+          {
+            "months_elapsed": 12,
+            "stock_price_for_100pct_return": 379.83,
+            "pct_above_entry_price": 24.4
+          },
+          {
+            "months_elapsed": 18,
+            "stock_price_for_100pct_return": 387.13,
+            "pct_above_entry_price": 26.8
+          }
+        ]
+      },
+      "residual_variance_report": {
+        "entry_price": 305.31,
+        "strike": 305.31,
+        "projected_entry_premium": 43.58,
+        "reality_premium": 51.9,
+        "p_itm_pct": 81.5,
+        "p_otm_pct": 18.5,
+        "expected_payoff_if_itm": 138.51,
+        "expected_value_ev": 104.84,
+        "ev_positive": "True",
+        "residual_variance": 2229.7284,
+        "pct_actual_within_90_band": 100.0,
+        "terminal_price_error_pct": -10.74,
+        "drawdown_error_pct": -10.4,
+        "kelly_criterion_pct": 25.0
+      },
+      "returns_analysis": {
+        "entry_premium": 43.58,
+        "target_value_100pct": 87.16,
+        "sim_pct_paths_hit_100": 72.5,
+        "sim_median_day_hit_100": 158,
+        "sim_earliest_day_hit_100": 14,
+        "sim_latest_day_hit_100": 503,
+        "sim_median_max_return_pct": 208.3,
+        "sim_avg_max_return_pct": 268.3,
+        "sim_top10pct_max_return": 582.1,
+        "sim_bottom10pct_max_return": 27.8,
+        "actual_hit_100": true,
+        "actual_day_hit_100": 463,
+        "actual_max_return_pct": 208.6,
+        "actual_max_return_day": 503,
+        "actual_terminal_option_value": 134.5,
+        "actual_terminal_return_pct": 208.6
+      },
+      "status": "ok"
+    },
+    {
+      "symbol": "WEC",
+      "strike": 91.96,
+      "screener_strike": 120.0,
+      "atm_mode": true,
+      "entry_score": 40.38,
+      "entry_price": 91.96,
+      "div_yield_pct": 3.97,
+      "training_years": 4,
+      "validation_years": 2,
+      "n_simulations": 5500,
+      "calibration": {
+        "annualised_mu_pct": 3.88,
+        "mu_recent_2yr_raw_pct": 3.69,
+        "mu_after_anchor_pct": 6.21,
+        "drift_method": "recent_2yr + 60pct_longrun_anchor + 15pct_cap",
+        "dividend_yield_pct": 3.97,
+        "training_sigma_pct": 26.42,
+        "ewma_sigma_pct": 15.62,
+        "validation_sigma_pct": 16.95,
+        "blended_sigma_pct": 15.42,
+        "coverage_correction_ratio": 1.0978,
+        "in_sample_coverage_pct": 98.8,
+        "risk_free_rate_pct": 3.88,
+        "calibration_method": "recent_drift + longrun_anchor + ewma_vol + coverage_correction"
+      },
+      "reality_check": {
+        "actual_terminal_price": 118.09,
+        "median_simulated_terminal": 96.5,
+        "sim_terminal_5th_pct": 67.23,
+        "sim_terminal_95th_pct": 138.15,
+        "terminal_price_error_pct": -18.29,
+        "sim_avg_max_drawdown_pct": -21.09,
+        "actual_max_drawdown_pct": -14.46,
+        "drawdown_error_pct": -45.83,
+        "reality_iv_used_pct": 19.95,
+        "reality_option_premium": 9.46
+      },
+      "greek_attribution": {
+        "greek_timeline": [
+          {
+            "years_to_expiry": 2.0,
+            "option_price": 7.3,
+            "delta": 0.4988,
+            "gamma": 0.018282,
+            "theta_daily": -0.0041,
+            "vega_per_1pct_iv": 0.4768,
+            "rho_per_1pct_rate": 0.7712
+          },
+          {
+            "years_to_expiry": 1.0,
+            "option_price": 5.39,
+            "delta": 0.5077,
+            "gamma": 0.02697,
+            "theta_daily": -0.0067,
+            "vega_per_1pct_iv": 0.3517,
+            "rho_per_1pct_rate": 0.413
+          },
+          {
+            "years_to_expiry": 0.25,
+            "option_price": 2.79,
+            "delta": 0.5091,
+            "gamma": 0.055677,
+            "theta_daily": -0.0149,
+            "vega_per_1pct_iv": 0.1815,
+            "rho_per_1pct_rate": 0.1101
+          }
+        ],
+        "cumulative_theta_cost": 3.97,
+        "return_checkpoints": [
+          {
+            "months_elapsed": 6,
+            "stock_price_for_100pct_return": 104.89,
+            "pct_above_entry_price": 14.1
+          },
+          {
+            "months_elapsed": 12,
+            "stock_price_for_100pct_return": 105.71,
+            "pct_above_entry_price": 15.0
+          },
+          {
+            "months_elapsed": 18,
+            "stock_price_for_100pct_return": 106.44,
+            "pct_above_entry_price": 15.8
+          }
+        ]
+      },
+      "residual_variance_report": {
+        "entry_price": 91.96,
+        "strike": 91.96,
+        "projected_entry_premium": 7.3,
+        "reality_premium": 9.46,
+        "p_itm_pct": 59.1,
+        "p_otm_pct": 40.9,
+        "expected_payoff_if_itm": 20.74,
+        "expected_value_ev": 9.28,
+        "ev_positive": "True",
+        "residual_variance": 466.1281,
+        "pct_actual_within_90_band": 99.6,
+        "terminal_price_error_pct": -18.29,
+        "drawdown_error_pct": -45.83,
+        "kelly_criterion_pct": 22.4
+      },
+      "returns_analysis": {
+        "entry_premium": 7.3,
+        "target_value_100pct": 14.6,
+        "sim_pct_paths_hit_100": 58.4,
+        "sim_median_day_hit_100": 149,
+        "sim_earliest_day_hit_100": 11,
+        "sim_latest_day_hit_100": 502,
+        "sim_median_max_return_pct": 136.4,
+        "sim_avg_max_return_pct": 208.3,
+        "sim_top10pct_max_return": 499.4,
+        "sim_bottom10pct_max_return": 12.9,
+        "actual_hit_100": true,
+        "actual_day_hit_100": 163,
+        "actual_max_return_pct": 274.9,
+        "actual_max_return_day": 499,
+        "actual_terminal_option_value": 26.13,
+        "actual_terminal_return_pct": 257.9
+      },
+      "status": "ok"
+    },
+    {
+      "symbol": "WAB",
+      "strike": 200.77,
+      "screener_strike": 300.0,
+      "atm_mode": true,
+      "entry_score": 38.88,
+      "entry_price": 200.77,
+      "div_yield_pct": 0.38,
+      "training_years": 4,
+      "validation_years": 2,
+      "n_simulations": 5500,
+      "calibration": {
+        "annualised_mu_pct": 15.0,
+        "mu_recent_2yr_raw_pct": 33.46,
+        "mu_after_anchor_pct": 24.08,
+        "drift_method": "recent_2yr + 60pct_longrun_anchor + 15pct_cap",
+        "dividend_yield_pct": 0.38,
+        "training_sigma_pct": 33.79,
+        "ewma_sigma_pct": 16.33,
+        "validation_sigma_pct": 28.57,
+        "blended_sigma_pct": 26.64,
+        "coverage_correction_ratio": 1.0642,
+        "in_sample_coverage_pct": 95.8,
+        "risk_free_rate_pct": 3.88,
+        "calibration_method": "recent_drift + longrun_anchor + ewma_vol + coverage_correction"
+      },
+      "reality_check": {
+        "actual_terminal_price": 293.2,
+        "median_simulated_terminal": 250.01,
+        "sim_terminal_5th_pct": 133.93,
+        "sim_terminal_95th_pct": 464.65,
+        "terminal_price_error_pct": -14.73,
+        "sim_avg_max_drawdown_pct": -30.29,
+        "actual_max_drawdown_pct": -23.55,
+        "drawdown_error_pct": -28.58,
+        "reality_iv_used_pct": 31.57,
+        "reality_option_premium": 41.16
+      },
+      "greek_attribution": {
+        "greek_timeline": [
+          {
+            "years_to_expiry": 2.0,
+            "option_price": 35.99,
+            "delta": 0.641,
+            "gamma": 0.004881,
+            "theta_daily": -0.0276,
+            "vega_per_1pct_iv": 1.0481,
+            "rho_per_1pct_rate": 1.8542
+          },
+          {
+            "years_to_expiry": 1.0,
+            "option_price": 24.45,
+            "delta": 0.6021,
+            "gamma": 0.007176,
+            "theta_daily": -0.0371,
+            "vega_per_1pct_iv": 0.7705,
+            "rho_per_1pct_rate": 0.9643
+          },
+          {
+            "years_to_expiry": 0.25,
+            "option_price": 11.5,
+            "delta": 0.5521,
+            "gamma": 0.014777,
+            "theta_daily": -0.0673,
+            "vega_per_1pct_iv": 0.3966,
+            "rho_per_1pct_rate": 0.2484
+          }
+        ],
+        "cumulative_theta_cost": 23.63,
+        "return_checkpoints": [
+          {
+            "months_elapsed": 6,
+            "stock_price_for_100pct_return": 255.75,
+            "pct_above_entry_price": 27.4
+          },
+          {
+            "months_elapsed": 12,
+            "stock_price_for_100pct_return": 262.29,
+            "pct_above_entry_price": 30.6
+          },
+          {
+            "months_elapsed": 18,
+            "stock_price_for_100pct_return": 268.48,
+            "pct_above_entry_price": 33.7
+          }
+        ]
+      },
+      "residual_variance_report": {
+        "entry_price": 200.77,
+        "strike": 200.77,
+        "projected_entry_premium": 35.99,
+        "reality_premium": 41.16,
+        "p_itm_pct": 73.0,
+        "p_otm_pct": 27.0,
+        "expected_payoff_if_itm": 108.66,
+        "expected_value_ev": 69.61,
+        "ev_positive": "True",
+        "residual_variance": 1865.3761,
+        "pct_actual_within_90_band": 99.4,
+        "terminal_price_error_pct": -14.73,
+        "drawdown_error_pct": -28.58,
+        "kelly_criterion_pct": 25.0
+      },
+      "returns_analysis": {
+        "entry_premium": 35.99,
+        "target_value_100pct": 71.98,
+        "sim_pct_paths_hit_100": 65.9,
+        "sim_median_day_hit_100": 150,
+        "sim_earliest_day_hit_100": 11,
+        "sim_latest_day_hit_100": 503,
+        "sim_median_max_return_pct": 175.0,
+        "sim_avg_max_return_pct": 249.9,
+        "sim_top10pct_max_return": 573.6,
+        "sim_bottom10pct_max_return": 18.6,
+        "actual_hit_100": true,
+        "actual_day_hit_100": 333,
+        "actual_max_return_pct": 197.1,
+        "actual_max_return_day": 409,
+        "actual_terminal_option_value": 92.5,
+        "actual_terminal_return_pct": 157.0
+      },
+      "status": "ok"
+    }
+  ]
+}
