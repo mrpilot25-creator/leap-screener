@@ -1,0 +1,550 @@
+{
+  "meta": {
+    "generated_at": "2026-12-22T18:47:07.768310Z",
+    "training_years": 4,
+    "validation_years": 2,
+    "n_simulations": 5500,
+    "atm_strike_mode": true,
+    "risk_free_rate_pct": 3.88,
+    "tickers_backtested": 67,
+    "entry_signal": "composite_score (best option per ticker, all passing tickers)"
+  },
+  "backtest_results": [
+    {
+      "symbol": "MU",
+      "strike": 770.0,
+      "screener_strike": 770.0,
+      "atm_mode": true,
+      "status": "error",
+      "error": "Too Many Requests. Rate limited. Try after a while."
+    },
+    {
+      "symbol": "AVGO",
+      "strike": 390.0,
+      "screener_strike": 390.0,
+      "atm_mode": true,
+      "status": "error",
+      "error": "Too Many Requests. Rate limited. Try after a while."
+    },
+    {
+      "symbol": "APH",
+      "strike": 75.0,
+      "screener_strike": 75.0,
+      "atm_mode": true,
+      "status": "error",
+      "error": "Too Many Requests. Rate limited. Try after a while."
+    },
+    {
+      "symbol": "LRCX",
+      "strike": 180.0,
+      "screener_strike": 180.0,
+      "atm_mode": true,
+      "status": "error",
+      "error": "Too Many Requests. Rate limited. Try after a while."
+    },
+    {
+      "symbol": "CSX",
+      "strike": 47.5,
+      "screener_strike": 47.5,
+      "atm_mode": true,
+      "status": "error",
+      "error": "Too Many Requests. Rate limited. Try after a while."
+    },
+    {
+      "symbol": "NVDA",
+      "strike": 135.0,
+      "screener_strike": 135.0,
+      "atm_mode": true,
+      "status": "error",
+      "error": "Too Many Requests. Rate limited. Try after a while."
+    },
+    {
+      "symbol": "AMD",
+      "strike": 470.0,
+      "screener_strike": 470.0,
+      "atm_mode": true,
+      "status": "error",
+      "error": "Too Many Requests. Rate limited. Try after a while."
+    },
+    {
+      "symbol": "ADI",
+      "strike": 360.0,
+      "screener_strike": 360.0,
+      "atm_mode": true,
+      "status": "error",
+      "error": "Too Many Requests. Rate limited. Try after a while."
+    },
+    {
+      "symbol": "EOG",
+      "strike": 145.0,
+      "screener_strike": 145.0,
+      "atm_mode": true,
+      "status": "error",
+      "error": "Too Many Requests. Rate limited. Try after a while."
+    },
+    {
+      "symbol": "CEG",
+      "strike": 280.0,
+      "screener_strike": 280.0,
+      "atm_mode": true,
+      "status": "error",
+      "error": "Too Many Requests. Rate limited. Try after a while."
+    },
+    {
+      "symbol": "PLTR",
+      "strike": 210.0,
+      "screener_strike": 210.0,
+      "atm_mode": true,
+      "status": "error",
+      "error": "Too Many Requests. Rate limited. Try after a while."
+    },
+    {
+      "symbol": "MSFT",
+      "strike": 460.0,
+      "screener_strike": 460.0,
+      "atm_mode": true,
+      "status": "error",
+      "error": "Too Many Requests. Rate limited. Try after a while."
+    },
+    {
+      "symbol": "HWM",
+      "strike": 240.0,
+      "screener_strike": 240.0,
+      "atm_mode": true,
+      "status": "error",
+      "error": "Too Many Requests. Rate limited. Try after a while."
+    },
+    {
+      "symbol": "AMAT",
+      "strike": 300.0,
+      "screener_strike": 300.0,
+      "atm_mode": true,
+      "status": "error",
+      "error": "Too Many Requests. Rate limited. Try after a while."
+    },
+    {
+      "symbol": "NEM",
+      "strike": 105.0,
+      "screener_strike": 105.0,
+      "atm_mode": true,
+      "status": "error",
+      "error": "Too Many Requests. Rate limited. Try after a while."
+    },
+    {
+      "symbol": "KEYS",
+      "strike": 310.0,
+      "screener_strike": 310.0,
+      "atm_mode": true,
+      "status": "error",
+      "error": "Too Many Requests. Rate limited. Try after a while."
+    },
+    {
+      "symbol": "ANET",
+      "strike": 230.0,
+      "screener_strike": 230.0,
+      "atm_mode": true,
+      "status": "error",
+      "error": "Too Many Requests. Rate limited. Try after a while."
+    },
+    {
+      "symbol": "KLAC",
+      "strike": 140.0,
+      "screener_strike": 140.0,
+      "atm_mode": true,
+      "status": "error",
+      "error": "Too Many Requests. Rate limited. Try after a while."
+    },
+    {
+      "symbol": "META",
+      "strike": 730.0,
+      "screener_strike": 730.0,
+      "atm_mode": true,
+      "status": "error",
+      "error": "Too Many Requests. Rate limited. Try after a while."
+    },
+    {
+      "symbol": "MPWR",
+      "strike": 1420.0,
+      "screener_strike": 1420.0,
+      "atm_mode": true,
+      "status": "error",
+      "error": "Too Many Requests. Rate limited. Try after a while."
+    },
+    {
+      "symbol": "AIG",
+      "strike": 75.0,
+      "screener_strike": 75.0,
+      "atm_mode": true,
+      "status": "error",
+      "error": "Too Many Requests. Rate limited. Try after a while."
+    },
+    {
+      "symbol": "APD",
+      "strike": 290.0,
+      "screener_strike": 290.0,
+      "atm_mode": true,
+      "status": "error",
+      "error": "Too Many Requests. Rate limited. Try after a while."
+    },
+    {
+      "symbol": "FANG",
+      "strike": 175.0,
+      "screener_strike": 175.0,
+      "atm_mode": true,
+      "status": "error",
+      "error": "Too Many Requests. Rate limited. Try after a while."
+    },
+    {
+      "symbol": "HPE",
+      "strike": 50.0,
+      "screener_strike": 50.0,
+      "atm_mode": true,
+      "status": "error",
+      "error": "Too Many Requests. Rate limited. Try after a while."
+    },
+    {
+      "symbol": "ADSK",
+      "strike": 220.0,
+      "screener_strike": 220.0,
+      "atm_mode": true,
+      "status": "error",
+      "error": "Too Many Requests. Rate limited. Try after a while."
+    },
+    {
+      "symbol": "COP",
+      "strike": 135.0,
+      "screener_strike": 135.0,
+      "atm_mode": true,
+      "status": "error",
+      "error": "Too Many Requests. Rate limited. Try after a while."
+    },
+    {
+      "symbol": "OXY",
+      "strike": 52.5,
+      "screener_strike": 52.5,
+      "atm_mode": true,
+      "status": "error",
+      "error": "Too Many Requests. Rate limited. Try after a while."
+    },
+    {
+      "symbol": "MCHP",
+      "strike": 65.0,
+      "screener_strike": 65.0,
+      "atm_mode": true,
+      "status": "error",
+      "error": "Too Many Requests. Rate limited. Try after a while."
+    },
+    {
+      "symbol": "LLY",
+      "strike": 1320.0,
+      "screener_strike": 1320.0,
+      "atm_mode": true,
+      "status": "error",
+      "error": "Too Many Requests. Rate limited. Try after a while."
+    },
+    {
+      "symbol": "DLR",
+      "strike": 170.0,
+      "screener_strike": 170.0,
+      "atm_mode": true,
+      "status": "error",
+      "error": "Too Many Requests. Rate limited. Try after a while."
+    },
+    {
+      "symbol": "ETR",
+      "strike": 105.0,
+      "screener_strike": 105.0,
+      "atm_mode": true,
+      "status": "error",
+      "error": "Too Many Requests. Rate limited. Try after a while."
+    },
+    {
+      "symbol": "FCX",
+      "strike": 50.0,
+      "screener_strike": 50.0,
+      "atm_mode": true,
+      "status": "error",
+      "error": "Too Many Requests. Rate limited. Try after a while."
+    },
+    {
+      "symbol": "CSCO",
+      "strike": 130.0,
+      "screener_strike": 130.0,
+      "atm_mode": true,
+      "status": "error",
+      "error": "Too Many Requests. Rate limited. Try after a while."
+    },
+    {
+      "symbol": "NXPI",
+      "strike": 260.0,
+      "screener_strike": 260.0,
+      "atm_mode": true,
+      "status": "error",
+      "error": "Too Many Requests. Rate limited. Try after a while."
+    },
+    {
+      "symbol": "KDP",
+      "strike": 32.0,
+      "screener_strike": 32.0,
+      "atm_mode": true,
+      "status": "error",
+      "error": "Too Many Requests. Rate limited. Try after a while."
+    },
+    {
+      "symbol": "CVX",
+      "strike": 210.0,
+      "screener_strike": 210.0,
+      "atm_mode": true,
+      "status": "error",
+      "error": "Too Many Requests. Rate limited. Try after a while."
+    },
+    {
+      "symbol": "GLW",
+      "strike": 105.0,
+      "screener_strike": 105.0,
+      "atm_mode": true,
+      "status": "error",
+      "error": "Too Many Requests. Rate limited. Try after a while."
+    },
+    {
+      "symbol": "AJG",
+      "strike": 280.0,
+      "screener_strike": 280.0,
+      "atm_mode": true,
+      "status": "error",
+      "error": "Too Many Requests. Rate limited. Try after a while."
+    },
+    {
+      "symbol": "NFLX",
+      "strike": 62.5,
+      "screener_strike": 62.5,
+      "atm_mode": true,
+      "status": "error",
+      "error": "Too Many Requests. Rate limited. Try after a while."
+    },
+    {
+      "symbol": "AEP",
+      "strike": 125.0,
+      "screener_strike": 125.0,
+      "atm_mode": true,
+      "status": "error",
+      "error": "Too Many Requests. Rate limited. Try after a while."
+    },
+    {
+      "symbol": "IRM",
+      "strike": 110.0,
+      "screener_strike": 110.0,
+      "atm_mode": true,
+      "status": "error",
+      "error": "Too Many Requests. Rate limited. Try after a while."
+    },
+    {
+      "symbol": "FOXA",
+      "strike": 75.0,
+      "screener_strike": 75.0,
+      "atm_mode": true,
+      "status": "error",
+      "error": "Too Many Requests. Rate limited. Try after a while."
+    },
+    {
+      "symbol": "OKE",
+      "strike": 92.5,
+      "screener_strike": 92.5,
+      "atm_mode": true,
+      "status": "error",
+      "error": "Too Many Requests. Rate limited. Try after a while."
+    },
+    {
+      "symbol": "ABBV",
+      "strike": 290.0,
+      "screener_strike": 290.0,
+      "atm_mode": true,
+      "status": "error",
+      "error": "Too Many Requests. Rate limited. Try after a while."
+    },
+    {
+      "symbol": "CHTR",
+      "strike": 175.0,
+      "screener_strike": 175.0,
+      "atm_mode": true,
+      "status": "error",
+      "error": "Too Many Requests. Rate limited. Try after a while."
+    },
+    {
+      "symbol": "FTNT",
+      "strike": 195.0,
+      "screener_strike": 195.0,
+      "atm_mode": true,
+      "status": "error",
+      "error": "Too Many Requests. Rate limited. Try after a while."
+    },
+    {
+      "symbol": "CBOE",
+      "strike": 370.0,
+      "screener_strike": 370.0,
+      "atm_mode": true,
+      "status": "error",
+      "error": "Too Many Requests. Rate limited. Try after a while."
+    },
+    {
+      "symbol": "NUE",
+      "strike": 270.0,
+      "screener_strike": 270.0,
+      "atm_mode": true,
+      "status": "error",
+      "error": "Too Many Requests. Rate limited. Try after a while."
+    },
+    {
+      "symbol": "BIIB",
+      "strike": 300.0,
+      "screener_strike": 300.0,
+      "atm_mode": true,
+      "status": "error",
+      "error": "Too Many Requests. Rate limited. Try after a while."
+    },
+    {
+      "symbol": "DIS",
+      "strike": 130.0,
+      "screener_strike": 130.0,
+      "atm_mode": true,
+      "status": "error",
+      "error": "Too Many Requests. Rate limited. Try after a while."
+    },
+    {
+      "symbol": "FAST",
+      "strike": 50.0,
+      "screener_strike": 50.0,
+      "atm_mode": true,
+      "status": "error",
+      "error": "Too Many Requests. Rate limited. Try after a while."
+    },
+    {
+      "symbol": "NDAQ",
+      "strike": 115.0,
+      "screener_strike": 115.0,
+      "atm_mode": true,
+      "status": "error",
+      "error": "Too Many Requests. Rate limited. Try after a while."
+    },
+    {
+      "symbol": "ABNB",
+      "strike": 185.0,
+      "screener_strike": 185.0,
+      "atm_mode": true,
+      "status": "error",
+      "error": "Too Many Requests. Rate limited. Try after a while."
+    },
+    {
+      "symbol": "INTU",
+      "strike": 280.0,
+      "screener_strike": 280.0,
+      "atm_mode": true,
+      "status": "error",
+      "error": "Too Many Requests. Rate limited. Try after a while."
+    },
+    {
+      "symbol": "AME",
+      "strike": 240.0,
+      "screener_strike": 240.0,
+      "atm_mode": true,
+      "status": "error",
+      "error": "Too Many Requests. Rate limited. Try after a while."
+    },
+    {
+      "symbol": "MA",
+      "strike": 670.0,
+      "screener_strike": 670.0,
+      "atm_mode": true,
+      "status": "error",
+      "error": "Too Many Requests. Rate limited. Try after a while."
+    },
+    {
+      "symbol": "ODFL",
+      "strike": 170.0,
+      "screener_strike": 170.0,
+      "atm_mode": true,
+      "status": "error",
+      "error": "Too Many Requests. Rate limited. Try after a while."
+    },
+    {
+      "symbol": "AMGN",
+      "strike": 470.0,
+      "screener_strike": 470.0,
+      "atm_mode": true,
+      "status": "error",
+      "error": "Too Many Requests. Rate limited. Try after a while."
+    },
+    {
+      "symbol": "CAT",
+      "strike": 580.0,
+      "screener_strike": 580.0,
+      "atm_mode": true,
+      "status": "error",
+      "error": "Too Many Requests. Rate limited. Try after a while."
+    },
+    {
+      "symbol": "ICE",
+      "strike": 180.0,
+      "screener_strike": 180.0,
+      "atm_mode": true,
+      "status": "error",
+      "error": "Too Many Requests. Rate limited. Try after a while."
+    },
+    {
+      "symbol": "KMI",
+      "strike": 32.0,
+      "screener_strike": 32.0,
+      "atm_mode": true,
+      "status": "error",
+      "error": "Too Many Requests. Rate limited. Try after a while."
+    },
+    {
+      "symbol": "DHR",
+      "strike": 240.0,
+      "screener_strike": 240.0,
+      "atm_mode": true,
+      "status": "error",
+      "error": "Too Many Requests. Rate limited. Try after a while."
+    },
+    {
+      "symbol": "FE",
+      "strike": 45.0,
+      "screener_strike": 45.0,
+      "atm_mode": true,
+      "status": "error",
+      "error": "Too Many Requests. Rate limited. Try after a while."
+    },
+    {
+      "symbol": "CME",
+      "strike": 320.0,
+      "screener_strike": 320.0,
+      "atm_mode": true,
+      "status": "error",
+      "error": "Too Many Requests. Rate limited. Try after a while."
+    },
+    {
+      "symbol": "ON",
+      "strike": 70.0,
+      "screener_strike": 70.0,
+      "atm_mode": true,
+      "status": "error",
+      "error": "Too Many Requests. Rate limited. Try after a while."
+    },
+    {
+      "symbol": "FOX",
+      "strike": 80.0,
+      "screener_strike": 80.0,
+      "atm_mode": true,
+      "status": "error",
+      "error": "Too Many Requests. Rate limited. Try after a while."
+    },
+    {
+      "symbol": "DGX",
+      "strike": 230.0,
+      "screener_strike": 230.0,
+      "atm_mode": true,
+      "status": "error",
+      "error": "Too Many Requests. Rate limited. Try after a while."
+    }
+  ]
+}
