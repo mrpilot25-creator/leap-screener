@@ -1,0 +1,4477 @@
+{
+  "meta": {
+    "generated_at": "2026-12-25T18:22:30.107501Z",
+    "projection_date": "2026-12-25",
+    "n_simulations": 1000,
+    "risk_free_rate_pct": 3.88,
+    "note": "Forward projections run from today to each option expiry using implied volatility as sigma and historical mu as drift. Dividend yield (q) is applied in all Black-Scholes pricing via the Merton continuous-dividend model. One projection per ticker using the ATM option."
+  },
+  "forward_projections": [
+    {
+      "symbol": "MU",
+      "current_price": 760.19,
+      "strike": 760.0,
+      "expiry": "2029-06-15",
+      "days_to_expiry": 903,
+      "years_to_expiry": 2.474,
+      "current_premium": 277.5,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 60.31,
+      "implied_vol_used_pct": 40.0,
+      "iv_was_capped": true,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 657.25,
+        "pct_5": 179.22,
+        "pct_25": 374.98,
+        "pct_75": 1075.58,
+        "pct_95": 2251.75
+      },
+      "upside_downside": {
+        "median_change_pct": -13.5,
+        "pct95_change_pct": 196.2,
+        "pct5_change_pct": -76.4
+      },
+      "p_itm_pct": 42.5,
+      "p_otm_pct": 57.5,
+      "p_100pct_return_pct": 23.1,
+      "expected_payoff_if_itm": 722.68,
+      "pv_expected_payoff": 656.53,
+      "expected_value_ev": 119.46,
+      "ev_positive": true,
+      "kelly_criterion_pct": 10.2,
+      "projected_option_value": 0.0,
+      "entry_gamma": 0.000748,
+      "entry_vega": 4.2762,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 1073.37,
+          "pct_above_current": 41.2
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 1106.34,
+          "pct_above_current": 45.5
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": 1140.49,
+          "pct_above_current": 50.0
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "APH",
+      "current_price": 78.47,
+      "strike": 80.0,
+      "expiry": "2029-01-19",
+      "days_to_expiry": 756,
+      "years_to_expiry": 2.071,
+      "current_premium": 22.05,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 51.23,
+      "implied_vol_used_pct": 40.0,
+      "iv_was_capped": true,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 68.68,
+        "pct_5": 21.36,
+        "pct_25": 42.25,
+        "pct_75": 112.32,
+        "pct_95": 221.19
+      },
+      "upside_downside": {
+        "median_change_pct": -12.5,
+        "pct95_change_pct": 181.9,
+        "pct5_change_pct": -72.8
+      },
+      "p_itm_pct": 41.2,
+      "p_otm_pct": 58.8,
+      "p_100pct_return_pct": 23.6,
+      "expected_payoff_if_itm": 67.38,
+      "pv_expected_payoff": 62.18,
+      "expected_value_ev": 12.65,
+      "ev_positive": true,
+      "kelly_criterion_pct": 11.0,
+      "projected_option_value": 0.0,
+      "entry_gamma": 0.008172,
+      "entry_vega": 0.4169,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 108.57,
+          "pct_above_current": 38.4
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 112.42,
+          "pct_above_current": 43.3
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": 116.31,
+          "pct_above_current": 48.2
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "ADI",
+      "current_price": 359.32,
+      "strike": 360.0,
+      "expiry": "2029-01-19",
+      "days_to_expiry": 756,
+      "years_to_expiry": 2.071,
+      "current_premium": 98.45,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 49.53,
+      "implied_vol_used_pct": 40.0,
+      "iv_was_capped": true,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 314.51,
+        "pct_5": 97.82,
+        "pct_25": 193.48,
+        "pct_75": 514.33,
+        "pct_95": 1012.86
+      },
+      "upside_downside": {
+        "median_change_pct": -12.5,
+        "pct95_change_pct": 181.9,
+        "pct5_change_pct": -72.8
+      },
+      "p_itm_pct": 41.8,
+      "p_otm_pct": 58.2,
+      "p_100pct_return_pct": 23.6,
+      "expected_payoff_if_itm": 310.42,
+      "pv_expected_payoff": 286.45,
+      "expected_value_ev": 62.44,
+      "ev_positive": true,
+      "kelly_criterion_pct": 11.7,
+      "projected_option_value": 0.0,
+      "entry_gamma": 0.001763,
+      "entry_vega": 1.8856,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 498.25,
+          "pct_above_current": 38.7
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 515.22,
+          "pct_above_current": 43.4
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": 532.16,
+          "pct_above_current": 48.1
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "LRCX",
+      "current_price": 179.05,
+      "strike": 180.0,
+      "expiry": "2029-01-19",
+      "days_to_expiry": 756,
+      "years_to_expiry": 2.071,
+      "current_premium": 63.45,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 64.18,
+      "implied_vol_used_pct": 40.0,
+      "iv_was_capped": true,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 156.72,
+        "pct_5": 48.75,
+        "pct_25": 96.41,
+        "pct_75": 256.29,
+        "pct_95": 504.71
+      },
+      "upside_downside": {
+        "median_change_pct": -12.5,
+        "pct95_change_pct": 181.9,
+        "pct5_change_pct": -72.8
+      },
+      "p_itm_pct": 41.7,
+      "p_otm_pct": 58.3,
+      "p_100pct_return_pct": 23.6,
+      "expected_payoff_if_itm": 154.44,
+      "pv_expected_payoff": 142.51,
+      "expected_value_ev": 22.44,
+      "ev_positive": true,
+      "kelly_criterion_pct": 8.9,
+      "projected_option_value": 0.0,
+      "entry_gamma": 0.003546,
+      "entry_vega": 0.9419,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 248.17,
+          "pct_above_current": 38.6
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 256.69,
+          "pct_above_current": 43.4
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": 265.21,
+          "pct_above_current": 48.1
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "AVGO",
+      "current_price": 398.38,
+      "strike": 400.0,
+      "expiry": "2029-01-19",
+      "days_to_expiry": 756,
+      "years_to_expiry": 2.071,
+      "current_premium": 119.03,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 53.53,
+      "implied_vol_used_pct": 40.0,
+      "iv_was_capped": true,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 348.7,
+        "pct_5": 108.46,
+        "pct_25": 214.51,
+        "pct_75": 570.24,
+        "pct_95": 1122.96
+      },
+      "upside_downside": {
+        "median_change_pct": -12.5,
+        "pct95_change_pct": 181.9,
+        "pct5_change_pct": -72.8
+      },
+      "p_itm_pct": 41.8,
+      "p_otm_pct": 58.2,
+      "p_100pct_return_pct": 23.6,
+      "expected_payoff_if_itm": 343.29,
+      "pv_expected_payoff": 316.78,
+      "expected_value_ev": 63.14,
+      "ev_positive": true,
+      "kelly_criterion_pct": 10.8,
+      "projected_option_value": 0.0,
+      "entry_gamma": 0.001592,
+      "entry_vega": 2.0939,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 552.26,
+          "pct_above_current": 38.6
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 571.17,
+          "pct_above_current": 43.4
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": 590.06,
+          "pct_above_current": 48.1
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "CSX",
+      "current_price": 49.51,
+      "strike": 50.0,
+      "expiry": "2029-01-19",
+      "days_to_expiry": 756,
+      "years_to_expiry": 2.071,
+      "current_premium": 8.75,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 32.98,
+      "implied_vol_used_pct": 32.98,
+      "iv_was_capped": false,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 46.88,
+        "pct_5": 17.9,
+        "pct_25": 31.4,
+        "pct_75": 70.32,
+        "pct_95": 122.95
+      },
+      "upside_downside": {
+        "median_change_pct": -5.3,
+        "pct95_change_pct": 148.3,
+        "pct5_change_pct": -63.9
+      },
+      "p_itm_pct": 45.2,
+      "p_otm_pct": 54.8,
+      "p_100pct_return_pct": 25.2,
+      "expected_payoff_if_itm": 33.61,
+      "pv_expected_payoff": 31.01,
+      "expected_value_ev": 9.22,
+      "ev_positive": true,
+      "kelly_criterion_pct": 15.5,
+      "projected_option_value": 0.02,
+      "entry_gamma": 0.015759,
+      "entry_vega": 0.2639,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 65.89,
+          "pct_above_current": 33.1
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 67.92,
+          "pct_above_current": 37.2
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": 69.92,
+          "pct_above_current": 41.2
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "EOG",
+      "current_price": 147.72,
+      "strike": 150.0,
+      "expiry": "2029-01-19",
+      "days_to_expiry": 756,
+      "years_to_expiry": 2.071,
+      "current_premium": 25.25,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 33.19,
+      "implied_vol_used_pct": 33.19,
+      "iv_was_capped": false,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 139.56,
+        "pct_5": 52.96,
+        "pct_25": 93.26,
+        "pct_75": 209.9,
+        "pct_95": 368.31
+      },
+      "upside_downside": {
+        "median_change_pct": -5.5,
+        "pct95_change_pct": 149.3,
+        "pct5_change_pct": -64.1
+      },
+      "p_itm_pct": 44.8,
+      "p_otm_pct": 55.2,
+      "p_100pct_return_pct": 25.2,
+      "expected_payoff_if_itm": 100.86,
+      "pv_expected_payoff": 93.07,
+      "expected_value_ev": 27.76,
+      "ev_positive": true,
+      "kelly_criterion_pct": 15.5,
+      "projected_option_value": 0.03,
+      "entry_gamma": 0.00527,
+      "entry_vega": 0.7905,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 196.68,
+          "pct_above_current": 33.1
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 202.85,
+          "pct_above_current": 37.3
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": 208.95,
+          "pct_above_current": 41.5
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "CEG",
+      "current_price": 280.65,
+      "strike": 280.0,
+      "expiry": "2029-01-19",
+      "days_to_expiry": 756,
+      "years_to_expiry": 2.071,
+      "current_premium": 82.1,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 51.95,
+      "implied_vol_used_pct": 40.0,
+      "iv_was_capped": true,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 245.65,
+        "pct_5": 76.41,
+        "pct_25": 151.12,
+        "pct_75": 401.72,
+        "pct_95": 791.1
+      },
+      "upside_downside": {
+        "median_change_pct": -12.5,
+        "pct95_change_pct": 181.9,
+        "pct5_change_pct": -72.8
+      },
+      "p_itm_pct": 42.2,
+      "p_otm_pct": 57.8,
+      "p_100pct_return_pct": 23.6,
+      "expected_payoff_if_itm": 241.33,
+      "pv_expected_payoff": 222.7,
+      "expected_value_ev": 46.52,
+      "ev_positive": true,
+      "kelly_criterion_pct": 11.3,
+      "projected_option_value": 0.0,
+      "entry_gamma": 0.00225,
+      "entry_vega": 1.4681,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 389.38,
+          "pct_above_current": 38.7
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 402.51,
+          "pct_above_current": 43.4
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": 415.58,
+          "pct_above_current": 48.1
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "PLTR",
+      "current_price": 208.16,
+      "strike": 210.0,
+      "expiry": "2029-06-15",
+      "days_to_expiry": 903,
+      "years_to_expiry": 2.474,
+      "current_premium": 76.67,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 61.4,
+      "implied_vol_used_pct": 40.0,
+      "iv_was_capped": true,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 179.97,
+        "pct_5": 49.08,
+        "pct_25": 102.68,
+        "pct_75": 294.52,
+        "pct_95": 616.59
+      },
+      "upside_downside": {
+        "median_change_pct": -13.5,
+        "pct95_change_pct": 196.2,
+        "pct5_change_pct": -76.4
+      },
+      "p_itm_pct": 42.2,
+      "p_otm_pct": 57.8,
+      "p_100pct_return_pct": 23.1,
+      "expected_payoff_if_itm": 197.39,
+      "pv_expected_payoff": 179.33,
+      "expected_value_ev": 31.36,
+      "ev_positive": true,
+      "kelly_criterion_pct": 9.9,
+      "projected_option_value": 0.0,
+      "entry_gamma": 0.002749,
+      "entry_vega": 1.1787,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 293.56,
+          "pct_above_current": 41.0
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 302.75,
+          "pct_above_current": 45.4
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": 312.31,
+          "pct_above_current": 50.0
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "AMD",
+      "current_price": 481.1,
+      "strike": 480.0,
+      "expiry": "2029-06-15",
+      "days_to_expiry": 903,
+      "years_to_expiry": 2.474,
+      "current_premium": 186.62,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 64.3,
+      "implied_vol_used_pct": 40.0,
+      "iv_was_capped": true,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 415.95,
+        "pct_5": 113.42,
+        "pct_25": 237.31,
+        "pct_75": 680.7,
+        "pct_95": 1425.06
+      },
+      "upside_downside": {
+        "median_change_pct": -13.5,
+        "pct95_change_pct": 196.2,
+        "pct5_change_pct": -76.4
+      },
+      "p_itm_pct": 42.6,
+      "p_otm_pct": 57.4,
+      "p_100pct_return_pct": 23.1,
+      "expected_payoff_if_itm": 457.26,
+      "pv_expected_payoff": 415.41,
+      "expected_value_ev": 69.85,
+      "ev_positive": true,
+      "kelly_criterion_pct": 9.6,
+      "projected_option_value": 0.0,
+      "entry_gamma": 0.00118,
+      "entry_vega": 2.7022,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 679.49,
+          "pct_above_current": 41.2
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 700.27,
+          "pct_above_current": 45.6
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": 721.78,
+          "pct_above_current": 50.0
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "NVDA",
+      "current_price": 141.83,
+      "strike": 140.0,
+      "expiry": "2029-01-19",
+      "days_to_expiry": 756,
+      "years_to_expiry": 2.071,
+      "current_premium": 41.65,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 51.45,
+      "implied_vol_used_pct": 40.0,
+      "iv_was_capped": true,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 124.14,
+        "pct_5": 38.61,
+        "pct_25": 76.37,
+        "pct_75": 203.02,
+        "pct_95": 399.79
+      },
+      "upside_downside": {
+        "median_change_pct": -12.5,
+        "pct95_change_pct": 181.9,
+        "pct5_change_pct": -72.8
+      },
+      "p_itm_pct": 43.0,
+      "p_otm_pct": 57.0,
+      "p_100pct_return_pct": 23.6,
+      "expected_payoff_if_itm": 121.18,
+      "pv_expected_payoff": 111.82,
+      "expected_value_ev": 24.34,
+      "ev_positive": true,
+      "kelly_criterion_pct": 11.7,
+      "projected_option_value": 0.0,
+      "entry_gamma": 0.004416,
+      "entry_vega": 0.7359,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 197.07,
+          "pct_above_current": 38.9
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 203.54,
+          "pct_above_current": 43.5
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": 209.94,
+          "pct_above_current": 48.0
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "TER",
+      "current_price": 220.35,
+      "strike": 220.0,
+      "expiry": "2029-01-19",
+      "days_to_expiry": 756,
+      "years_to_expiry": 2.071,
+      "current_premium": 94.85,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 78.88,
+      "implied_vol_used_pct": 40.0,
+      "iv_was_capped": true,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 192.87,
+        "pct_5": 59.99,
+        "pct_25": 118.65,
+        "pct_75": 315.41,
+        "pct_95": 621.13
+      },
+      "upside_downside": {
+        "median_change_pct": -12.5,
+        "pct95_change_pct": 181.9,
+        "pct5_change_pct": -72.8
+      },
+      "p_itm_pct": 42.2,
+      "p_otm_pct": 57.8,
+      "p_100pct_return_pct": 23.6,
+      "expected_payoff_if_itm": 189.32,
+      "pv_expected_payoff": 174.7,
+      "expected_value_ev": 18.9,
+      "ev_positive": true,
+      "kelly_criterion_pct": 6.6,
+      "projected_option_value": 0.0,
+      "entry_gamma": 0.002867,
+      "entry_vega": 1.1533,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 305.69,
+          "pct_above_current": 38.7
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 316.02,
+          "pct_above_current": 43.4
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": 326.3,
+          "pct_above_current": 48.1
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "AMAT",
+      "current_price": 297.52,
+      "strike": 300.0,
+      "expiry": "2029-01-19",
+      "days_to_expiry": 756,
+      "years_to_expiry": 2.071,
+      "current_premium": 99.5,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 60.54,
+      "implied_vol_used_pct": 40.0,
+      "iv_was_capped": true,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 260.42,
+        "pct_5": 81.0,
+        "pct_25": 160.2,
+        "pct_75": 425.87,
+        "pct_95": 838.66
+      },
+      "upside_downside": {
+        "median_change_pct": -12.5,
+        "pct95_change_pct": 181.9,
+        "pct5_change_pct": -72.8
+      },
+      "p_itm_pct": 41.7,
+      "p_otm_pct": 58.3,
+      "p_100pct_return_pct": 23.6,
+      "expected_payoff_if_itm": 255.72,
+      "pv_expected_payoff": 235.98,
+      "expected_value_ev": 40.39,
+      "ev_positive": true,
+      "kelly_criterion_pct": 9.5,
+      "projected_option_value": 0.0,
+      "entry_gamma": 0.002139,
+      "entry_vega": 1.5686,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 412.21,
+          "pct_above_current": 38.5
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 426.47,
+          "pct_above_current": 43.3
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": 440.76,
+          "pct_above_current": 48.1
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "HWM",
+      "current_price": 249.84,
+      "strike": 250.0,
+      "expiry": "2029-01-19",
+      "days_to_expiry": 756,
+      "years_to_expiry": 2.071,
+      "current_premium": 65.4,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 47.47,
+      "implied_vol_used_pct": 40.0,
+      "iv_was_capped": true,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 218.68,
+        "pct_5": 68.02,
+        "pct_25": 134.53,
+        "pct_75": 357.62,
+        "pct_95": 704.25
+      },
+      "upside_downside": {
+        "median_change_pct": -12.5,
+        "pct95_change_pct": 181.9,
+        "pct5_change_pct": -72.8
+      },
+      "p_itm_pct": 42.0,
+      "p_otm_pct": 58.0,
+      "p_100pct_return_pct": 23.6,
+      "expected_payoff_if_itm": 215.12,
+      "pv_expected_payoff": 198.51,
+      "expected_value_ev": 45.44,
+      "ev_positive": true,
+      "kelly_criterion_pct": 12.2,
+      "projected_option_value": 0.0,
+      "entry_gamma": 0.002533,
+      "entry_vega": 1.3098,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 346.5,
+          "pct_above_current": 38.7
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 358.27,
+          "pct_above_current": 43.4
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": 370.0,
+          "pct_above_current": 48.1
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "KLAC",
+      "current_price": 138.6,
+      "strike": 140.0,
+      "expiry": "2029-01-19",
+      "days_to_expiry": 756,
+      "years_to_expiry": 2.071,
+      "current_premium": 47.85,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 62.72,
+      "implied_vol_used_pct": 40.0,
+      "iv_was_capped": true,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 121.32,
+        "pct_5": 37.73,
+        "pct_25": 74.63,
+        "pct_75": 198.39,
+        "pct_95": 390.69
+      },
+      "upside_downside": {
+        "median_change_pct": -12.5,
+        "pct95_change_pct": 181.9,
+        "pct5_change_pct": -72.8
+      },
+      "p_itm_pct": 41.7,
+      "p_otm_pct": 58.3,
+      "p_100pct_return_pct": 23.6,
+      "expected_payoff_if_itm": 118.88,
+      "pv_expected_payoff": 109.7,
+      "expected_value_ev": 17.85,
+      "ev_positive": true,
+      "kelly_criterion_pct": 9.1,
+      "projected_option_value": 0.0,
+      "entry_gamma": 0.004597,
+      "entry_vega": 0.7316,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 191.99,
+          "pct_above_current": 38.5
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 198.65,
+          "pct_above_current": 43.3
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": 205.34,
+          "pct_above_current": 48.2
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "ANET",
+      "current_price": 234.54,
+      "strike": 230.0,
+      "expiry": "2029-01-19",
+      "days_to_expiry": 756,
+      "years_to_expiry": 2.071,
+      "current_premium": 82.83,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 62.38,
+      "implied_vol_used_pct": 40.0,
+      "iv_was_capped": true,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 205.29,
+        "pct_5": 63.85,
+        "pct_25": 126.29,
+        "pct_75": 335.72,
+        "pct_95": 661.13
+      },
+      "upside_downside": {
+        "median_change_pct": -12.5,
+        "pct95_change_pct": 181.9,
+        "pct5_change_pct": -72.8
+      },
+      "p_itm_pct": 43.3,
+      "p_otm_pct": 56.7,
+      "p_100pct_return_pct": 23.6,
+      "expected_payoff_if_itm": 200.5,
+      "pv_expected_payoff": 185.02,
+      "expected_value_ev": 33.15,
+      "ev_positive": true,
+      "kelly_criterion_pct": 9.9,
+      "projected_option_value": 0.01,
+      "entry_gamma": 0.002656,
+      "entry_vega": 1.2106,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 326.17,
+          "pct_above_current": 39.1
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 336.72,
+          "pct_above_current": 43.6
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": 347.09,
+          "pct_above_current": 48.0
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "NEM",
+      "current_price": 108.69,
+      "strike": 110.0,
+      "expiry": "2029-01-19",
+      "days_to_expiry": 756,
+      "years_to_expiry": 2.071,
+      "current_premium": 29.05,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 49.66,
+      "implied_vol_used_pct": 40.0,
+      "iv_was_capped": true,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 95.14,
+        "pct_5": 29.59,
+        "pct_25": 58.52,
+        "pct_75": 155.58,
+        "pct_95": 306.38
+      },
+      "upside_downside": {
+        "median_change_pct": -12.5,
+        "pct95_change_pct": 181.9,
+        "pct5_change_pct": -72.8
+      },
+      "p_itm_pct": 41.7,
+      "p_otm_pct": 58.3,
+      "p_100pct_return_pct": 23.6,
+      "expected_payoff_if_itm": 93.02,
+      "pv_expected_payoff": 85.83,
+      "expected_value_ev": 18.86,
+      "ev_positive": true,
+      "kelly_criterion_pct": 11.7,
+      "projected_option_value": 0.0,
+      "entry_gamma": 0.00587,
+      "entry_vega": 0.5745,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 150.52,
+          "pct_above_current": 38.5
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 155.77,
+          "pct_above_current": 43.3
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": 161.04,
+          "pct_above_current": 48.2
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "STX",
+      "current_price": 601.03,
+      "strike": 600.0,
+      "expiry": "2029-06-15",
+      "days_to_expiry": 903,
+      "years_to_expiry": 2.474,
+      "current_premium": 259.85,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 72.52,
+      "implied_vol_used_pct": 40.0,
+      "iv_was_capped": true,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 519.64,
+        "pct_5": 141.7,
+        "pct_25": 296.47,
+        "pct_75": 850.39,
+        "pct_95": 1780.3
+      },
+      "upside_downside": {
+        "median_change_pct": -13.5,
+        "pct95_change_pct": 196.2,
+        "pct5_change_pct": -76.4
+      },
+      "p_itm_pct": 42.5,
+      "p_otm_pct": 57.5,
+      "p_100pct_return_pct": 23.1,
+      "expected_payoff_if_itm": 572.25,
+      "pv_expected_payoff": 519.88,
+      "expected_value_ev": 71.53,
+      "ev_positive": true,
+      "kelly_criterion_pct": 8.2,
+      "projected_option_value": 0.0,
+      "entry_gamma": 0.000945,
+      "entry_vega": 3.3772,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 848.81,
+          "pct_above_current": 41.2
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 874.8,
+          "pct_above_current": 45.6
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": 901.71,
+          "pct_above_current": 50.0
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "META",
+      "current_price": 736.89,
+      "strike": 740.0,
+      "expiry": "2029-06-15",
+      "days_to_expiry": 903,
+      "years_to_expiry": 2.474,
+      "current_premium": 221.57,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 49.76,
+      "implied_vol_used_pct": 40.0,
+      "iv_was_capped": true,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 637.1,
+        "pct_5": 173.73,
+        "pct_25": 363.49,
+        "pct_75": 1042.61,
+        "pct_95": 2182.73
+      },
+      "upside_downside": {
+        "median_change_pct": -13.5,
+        "pct95_change_pct": 196.2,
+        "pct5_change_pct": -76.4
+      },
+      "p_itm_pct": 42.4,
+      "p_otm_pct": 57.6,
+      "p_100pct_return_pct": 23.1,
+      "expected_payoff_if_itm": 698.88,
+      "pv_expected_payoff": 634.91,
+      "expected_value_ev": 141.58,
+      "ev_positive": true,
+      "kelly_criterion_pct": 12.1,
+      "projected_option_value": 0.0,
+      "entry_gamma": 0.000774,
+      "entry_vega": 4.1588,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 1039.85,
+          "pct_above_current": 41.1
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 1072.09,
+          "pct_above_current": 45.5
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": 1105.54,
+          "pct_above_current": 50.0
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "KEYS",
+      "current_price": 307.63,
+      "strike": 310.0,
+      "expiry": "2029-01-19",
+      "days_to_expiry": 756,
+      "years_to_expiry": 2.071,
+      "current_premium": 91.45,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 53.49,
+      "implied_vol_used_pct": 40.0,
+      "iv_was_capped": true,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 269.27,
+        "pct_5": 83.75,
+        "pct_25": 165.65,
+        "pct_75": 440.34,
+        "pct_95": 867.15
+      },
+      "upside_downside": {
+        "median_change_pct": -12.5,
+        "pct95_change_pct": 181.9,
+        "pct5_change_pct": -72.8
+      },
+      "p_itm_pct": 41.7,
+      "p_otm_pct": 58.3,
+      "p_100pct_return_pct": 23.6,
+      "expected_payoff_if_itm": 264.61,
+      "pv_expected_payoff": 244.17,
+      "expected_value_ev": 48.51,
+      "ev_positive": true,
+      "kelly_criterion_pct": 10.8,
+      "projected_option_value": 0.0,
+      "entry_gamma": 0.002068,
+      "entry_vega": 1.6211,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 426.26,
+          "pct_above_current": 38.6
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 440.97,
+          "pct_above_current": 43.3
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": 455.72,
+          "pct_above_current": 48.1
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "MSFT",
+      "current_price": 466.63,
+      "strike": 470.0,
+      "expiry": "2029-06-15",
+      "days_to_expiry": 903,
+      "years_to_expiry": 2.474,
+      "current_premium": 115.47,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 40.94,
+      "implied_vol_used_pct": 40.0,
+      "iv_was_capped": true,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 403.44,
+        "pct_5": 110.01,
+        "pct_25": 230.18,
+        "pct_75": 660.23,
+        "pct_95": 1382.2
+      },
+      "upside_downside": {
+        "median_change_pct": -13.5,
+        "pct95_change_pct": 196.2,
+        "pct5_change_pct": -76.4
+      },
+      "p_itm_pct": 42.4,
+      "p_otm_pct": 57.6,
+      "p_100pct_return_pct": 23.1,
+      "expected_payoff_if_itm": 441.16,
+      "pv_expected_payoff": 400.78,
+      "expected_value_ev": 103.42,
+      "ev_positive": true,
+      "kelly_criterion_pct": 13.7,
+      "projected_option_value": 0.0,
+      "entry_gamma": 0.001225,
+      "entry_vega": 2.6393,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 658.21,
+          "pct_above_current": 41.1
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 678.74,
+          "pct_above_current": 45.5
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": 700.08,
+          "pct_above_current": 50.0
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "TXN",
+      "current_price": 293.69,
+      "strike": 290.0,
+      "expiry": "2029-01-19",
+      "days_to_expiry": 756,
+      "years_to_expiry": 2.071,
+      "current_premium": 80.17,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 48.67,
+      "implied_vol_used_pct": 40.0,
+      "iv_was_capped": true,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 257.07,
+        "pct_5": 79.96,
+        "pct_25": 158.14,
+        "pct_75": 420.39,
+        "pct_95": 827.86
+      },
+      "upside_downside": {
+        "median_change_pct": -12.5,
+        "pct95_change_pct": 181.9,
+        "pct5_change_pct": -72.8
+      },
+      "p_itm_pct": 43.0,
+      "p_otm_pct": 57.0,
+      "p_100pct_return_pct": 23.6,
+      "expected_payoff_if_itm": 250.82,
+      "pv_expected_payoff": 231.45,
+      "expected_value_ev": 53.83,
+      "ev_positive": true,
+      "kelly_criterion_pct": 12.4,
+      "projected_option_value": 0.0,
+      "entry_gamma": 0.002133,
+      "entry_vega": 1.5243,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 408.04,
+          "pct_above_current": 38.9
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 421.46,
+          "pct_above_current": 43.5
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": 434.73,
+          "pct_above_current": 48.0
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "FANG",
+      "current_price": 174.95,
+      "strike": 175.0,
+      "expiry": "2029-01-19",
+      "days_to_expiry": 756,
+      "years_to_expiry": 2.071,
+      "current_premium": 35.95,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 37.57,
+      "implied_vol_used_pct": 37.57,
+      "iv_was_capped": false,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 157.62,
+        "pct_5": 52.63,
+        "pct_25": 99.87,
+        "pct_75": 250.17,
+        "pct_95": 472.78
+      },
+      "upside_downside": {
+        "median_change_pct": -9.9,
+        "pct95_change_pct": 170.2,
+        "pct5_change_pct": -69.9
+      },
+      "p_itm_pct": 43.3,
+      "p_otm_pct": 56.7,
+      "p_100pct_return_pct": 24.2,
+      "expected_payoff_if_itm": 139.13,
+      "pv_expected_payoff": 128.38,
+      "expected_value_ev": 35.21,
+      "ev_positive": true,
+      "kelly_criterion_pct": 14.3,
+      "projected_option_value": 0.01,
+      "entry_gamma": 0.003864,
+      "entry_vega": 0.9203,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 239.42,
+          "pct_above_current": 36.9
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 247.23,
+          "pct_above_current": 41.3
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": 254.94,
+          "pct_above_current": 45.7
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "DLR",
+      "current_price": 174.65,
+      "strike": 175.0,
+      "expiry": "2029-01-19",
+      "days_to_expiry": 756,
+      "years_to_expiry": 2.071,
+      "current_premium": 33.3,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 35.49,
+      "implied_vol_used_pct": 35.49,
+      "iv_was_capped": false,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 161.05,
+        "pct_5": 57.14,
+        "pct_25": 104.65,
+        "pct_75": 249.17,
+        "pct_95": 454.59
+      },
+      "upside_downside": {
+        "median_change_pct": -7.8,
+        "pct95_change_pct": 160.3,
+        "pct5_change_pct": -67.3
+      },
+      "p_itm_pct": 44.3,
+      "p_otm_pct": 55.7,
+      "p_100pct_return_pct": 24.7,
+      "expected_payoff_if_itm": 129.54,
+      "pv_expected_payoff": 119.54,
+      "expected_value_ev": 34.41,
+      "ev_positive": true,
+      "kelly_criterion_pct": 15.0,
+      "projected_option_value": 0.02,
+      "entry_gamma": 0.004114,
+      "entry_vega": 0.9224,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 236.15,
+          "pct_above_current": 35.2
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 243.61,
+          "pct_above_current": 39.5
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": 250.95,
+          "pct_above_current": 43.7
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "APD",
+      "current_price": 296.16,
+      "strike": 300.0,
+      "expiry": "2027-12-17",
+      "days_to_expiry": 357,
+      "years_to_expiry": 0.978,
+      "current_premium": 28.8,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 29.2,
+      "implied_vol_used_pct": 29.2,
+      "iv_was_capped": false,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 293.1,
+        "pct_5": 156.52,
+        "pct_25": 229.53,
+        "pct_75": 370.19,
+        "pct_95": 523.8
+      },
+      "upside_downside": {
+        "median_change_pct": -1.0,
+        "pct95_change_pct": 76.9,
+        "pct5_change_pct": -47.1
+      },
+      "p_itm_pct": 47.1,
+      "p_otm_pct": 52.9,
+      "p_100pct_return_pct": null,
+      "expected_payoff_if_itm": 102.3,
+      "pv_expected_payoff": 98.49,
+      "expected_value_ev": 31.15,
+      "ev_positive": true,
+      "kelly_criterion_pct": 16.1,
+      "projected_option_value": 1.07,
+      "entry_gamma": 0.004542,
+      "entry_vega": 1.1377,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 364.28,
+          "pct_above_current": 23.0
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": null,
+          "pct_above_current": null
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": null,
+          "pct_above_current": null
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "MPWR",
+      "current_price": 1435.27,
+      "strike": 1440.0,
+      "expiry": "2027-12-17",
+      "days_to_expiry": 357,
+      "years_to_expiry": 0.978,
+      "current_premium": 363.0,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 65.44,
+      "implied_vol_used_pct": 65.44,
+      "iv_was_capped": false,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 1107.22,
+        "pct_5": 271.44,
+        "pct_25": 640.14,
+        "pct_75": 1868.59,
+        "pct_95": 4067.5
+      },
+      "upside_downside": {
+        "median_change_pct": -22.9,
+        "pct95_change_pct": 183.4,
+        "pct5_change_pct": -81.1
+      },
+      "p_itm_pct": 37.0,
+      "p_otm_pct": 63.0,
+      "p_100pct_return_pct": null,
+      "expected_payoff_if_itm": 1284.03,
+      "pv_expected_payoff": 1236.22,
+      "expected_value_ev": 228.71,
+      "ev_positive": true,
+      "kelly_criterion_pct": 9.6,
+      "projected_option_value": 0.0,
+      "entry_gamma": 0.0004,
+      "entry_vega": 5.274,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 2098.52,
+          "pct_above_current": 46.2
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": null,
+          "pct_above_current": null
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": null,
+          "pct_above_current": null
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "MCHP",
+      "current_price": 67.3,
+      "strike": 67.5,
+      "expiry": "2029-01-19",
+      "days_to_expiry": 756,
+      "years_to_expiry": 2.071,
+      "current_premium": 19.75,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 52.47,
+      "implied_vol_used_pct": 40.0,
+      "iv_was_capped": true,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 58.91,
+        "pct_5": 18.32,
+        "pct_25": 36.24,
+        "pct_75": 96.33,
+        "pct_95": 189.71
+      },
+      "upside_downside": {
+        "median_change_pct": -12.5,
+        "pct95_change_pct": 181.9,
+        "pct5_change_pct": -72.8
+      },
+      "p_itm_pct": 41.8,
+      "p_otm_pct": 58.2,
+      "p_100pct_return_pct": 23.6,
+      "expected_payoff_if_itm": 58.07,
+      "pv_expected_payoff": 53.58,
+      "expected_value_ev": 10.9,
+      "ev_positive": true,
+      "kelly_criterion_pct": 11.0,
+      "projected_option_value": 0.0,
+      "entry_gamma": 0.009419,
+      "entry_vega": 0.3534,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 93.31,
+          "pct_above_current": 38.6
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 96.49,
+          "pct_above_current": 43.4
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": 99.68,
+          "pct_above_current": 48.1
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "ADSK",
+      "current_price": 218.67,
+      "strike": 220.0,
+      "expiry": "2029-01-19",
+      "days_to_expiry": 756,
+      "years_to_expiry": 2.071,
+      "current_premium": 59.95,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 51.59,
+      "implied_vol_used_pct": 40.0,
+      "iv_was_capped": true,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 191.4,
+        "pct_5": 59.53,
+        "pct_25": 117.74,
+        "pct_75": 313.0,
+        "pct_95": 616.39
+      },
+      "upside_downside": {
+        "median_change_pct": -12.5,
+        "pct95_change_pct": 181.9,
+        "pct5_change_pct": -72.8
+      },
+      "p_itm_pct": 41.7,
+      "p_otm_pct": 58.3,
+      "p_100pct_return_pct": 23.6,
+      "expected_payoff_if_itm": 188.44,
+      "pv_expected_payoff": 173.89,
+      "expected_value_ev": 37.56,
+      "ev_positive": true,
+      "kelly_criterion_pct": 11.6,
+      "projected_option_value": 0.0,
+      "entry_gamma": 0.002905,
+      "entry_vega": 1.151,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 303.05,
+          "pct_above_current": 38.6
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 313.48,
+          "pct_above_current": 43.4
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": 323.92,
+          "pct_above_current": 48.1
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "COP",
+      "current_price": 136.24,
+      "strike": 135.0,
+      "expiry": "2029-01-19",
+      "days_to_expiry": 756,
+      "years_to_expiry": 2.071,
+      "current_premium": 25.98,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 34.18,
+      "implied_vol_used_pct": 34.18,
+      "iv_was_capped": false,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 127.41,
+        "pct_5": 46.97,
+        "pct_25": 84.12,
+        "pct_75": 193.96,
+        "pct_95": 346.1
+      },
+      "upside_downside": {
+        "median_change_pct": -6.5,
+        "pct95_change_pct": 154.0,
+        "pct5_change_pct": -65.5
+      },
+      "p_itm_pct": 45.9,
+      "p_otm_pct": 54.1,
+      "p_100pct_return_pct": 25.0,
+      "expected_payoff_if_itm": 96.22,
+      "pv_expected_payoff": 88.79,
+      "expected_value_ev": 26.7,
+      "ev_positive": true,
+      "kelly_criterion_pct": 15.6,
+      "projected_option_value": 0.09,
+      "entry_gamma": 0.005432,
+      "entry_vega": 0.7138,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 183.13,
+          "pct_above_current": 34.4
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 188.62,
+          "pct_above_current": 38.4
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": 193.96,
+          "pct_above_current": 42.4
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "AIG",
+      "current_price": 77.43,
+      "strike": 77.5,
+      "expiry": "2029-01-19",
+      "days_to_expiry": 756,
+      "years_to_expiry": 2.071,
+      "current_premium": 12.25,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 29.72,
+      "implied_vol_used_pct": 29.72,
+      "iv_was_capped": false,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 75.65,
+        "pct_5": 31.77,
+        "pct_25": 52.73,
+        "pct_75": 109.03,
+        "pct_95": 180.39
+      },
+      "upside_downside": {
+        "median_change_pct": -2.3,
+        "pct95_change_pct": 133.0,
+        "pct5_change_pct": -59.0
+      },
+      "p_itm_pct": 48.1,
+      "p_otm_pct": 51.9,
+      "p_100pct_return_pct": 26.3,
+      "expected_payoff_if_itm": 46.27,
+      "pv_expected_payoff": 42.69,
+      "expected_value_ev": 14.18,
+      "ev_positive": true,
+      "kelly_criterion_pct": 17.2,
+      "projected_option_value": 0.27,
+      "entry_gamma": 0.011121,
+      "entry_vega": 0.4104,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 101.18,
+          "pct_above_current": 30.7
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 104.04,
+          "pct_above_current": 34.4
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": 106.81,
+          "pct_above_current": 37.9
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "HPE",
+      "current_price": 50.92,
+      "strike": 50.0,
+      "expiry": "2029-01-19",
+      "days_to_expiry": 756,
+      "years_to_expiry": 2.071,
+      "current_premium": 18.17,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 63.2,
+      "implied_vol_used_pct": 40.0,
+      "iv_was_capped": true,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 44.57,
+        "pct_5": 13.86,
+        "pct_25": 27.42,
+        "pct_75": 72.89,
+        "pct_95": 143.53
+      },
+      "upside_downside": {
+        "median_change_pct": -12.5,
+        "pct95_change_pct": 181.9,
+        "pct5_change_pct": -72.8
+      },
+      "p_itm_pct": 43.1,
+      "p_otm_pct": 56.9,
+      "p_100pct_return_pct": 23.6,
+      "expected_payoff_if_itm": 43.67,
+      "pv_expected_payoff": 40.29,
+      "expected_value_ev": 7.03,
+      "ev_positive": true,
+      "kelly_criterion_pct": 9.7,
+      "projected_option_value": 0.0,
+      "entry_gamma": 0.012248,
+      "entry_vega": 0.2631,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 70.8,
+          "pct_above_current": 39.0
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 73.1,
+          "pct_above_current": 43.6
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": 75.36,
+          "pct_above_current": 48.0
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "FCX",
+      "current_price": 51.18,
+      "strike": 50.0,
+      "expiry": "2029-01-19",
+      "days_to_expiry": 756,
+      "years_to_expiry": 2.071,
+      "current_premium": 14.88,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 50.18,
+      "implied_vol_used_pct": 40.0,
+      "iv_was_capped": true,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 44.8,
+        "pct_5": 13.93,
+        "pct_25": 27.56,
+        "pct_75": 73.26,
+        "pct_95": 144.27
+      },
+      "upside_downside": {
+        "median_change_pct": -12.5,
+        "pct95_change_pct": 181.9,
+        "pct5_change_pct": -72.8
+      },
+      "p_itm_pct": 43.5,
+      "p_otm_pct": 56.5,
+      "p_100pct_return_pct": 23.6,
+      "expected_payoff_if_itm": 43.74,
+      "pv_expected_payoff": 40.36,
+      "expected_value_ev": 9.15,
+      "ev_positive": true,
+      "kelly_criterion_pct": 12.1,
+      "projected_option_value": 0.0,
+      "entry_gamma": 0.012136,
+      "entry_vega": 0.2634,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 71.21,
+          "pct_above_current": 39.1
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 73.49,
+          "pct_above_current": 43.6
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": 75.73,
+          "pct_above_current": 48.0
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "LLY",
+      "current_price": 1349.81,
+      "strike": 1340.0,
+      "expiry": "2029-01-19",
+      "days_to_expiry": 756,
+      "years_to_expiry": 2.071,
+      "current_premium": 331.9,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 43.88,
+      "implied_vol_used_pct": 40.0,
+      "iv_was_capped": true,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 1181.48,
+        "pct_5": 367.48,
+        "pct_25": 726.81,
+        "pct_75": 1932.11,
+        "pct_95": 3804.87
+      },
+      "upside_downside": {
+        "median_change_pct": -12.5,
+        "pct95_change_pct": 181.9,
+        "pct5_change_pct": -72.8
+      },
+      "p_itm_pct": 42.5,
+      "p_otm_pct": 57.5,
+      "p_100pct_return_pct": 23.6,
+      "expected_payoff_if_itm": 1159.16,
+      "pv_expected_payoff": 1069.65,
+      "expected_value_ev": 263.76,
+      "ev_positive": true,
+      "kelly_criterion_pct": 13.0,
+      "projected_option_value": 0.01,
+      "entry_gamma": 0.000466,
+      "entry_vega": 7.0346,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 1874.03,
+          "pct_above_current": 38.8
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 1936.45,
+          "pct_above_current": 43.5
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": 1998.4,
+          "pct_above_current": 48.1
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "OXY",
+      "current_price": 52.54,
+      "strike": 52.5,
+      "expiry": "2029-01-19",
+      "days_to_expiry": 756,
+      "years_to_expiry": 2.071,
+      "current_premium": 10.5,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 35.94,
+      "implied_vol_used_pct": 35.94,
+      "iv_was_capped": false,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 48.21,
+        "pct_5": 16.88,
+        "pct_25": 31.16,
+        "pct_75": 75.0,
+        "pct_95": 137.88
+      },
+      "upside_downside": {
+        "median_change_pct": -8.2,
+        "pct95_change_pct": 162.4,
+        "pct5_change_pct": -67.9
+      },
+      "p_itm_pct": 44.2,
+      "p_otm_pct": 55.8,
+      "p_100pct_return_pct": 24.7,
+      "expected_payoff_if_itm": 39.59,
+      "pv_expected_payoff": 36.53,
+      "expected_value_ev": 10.29,
+      "ev_positive": true,
+      "kelly_criterion_pct": 14.7,
+      "projected_option_value": 0.01,
+      "entry_gamma": 0.013466,
+      "entry_vega": 0.2767,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 71.25,
+          "pct_above_current": 35.6
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 73.5,
+          "pct_above_current": 39.9
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": 75.72,
+          "pct_above_current": 44.1
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "CSCO",
+      "current_price": 133.23,
+      "strike": 135.0,
+      "expiry": "2029-01-19",
+      "days_to_expiry": 756,
+      "years_to_expiry": 2.071,
+      "current_premium": 33.58,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 46.5,
+      "implied_vol_used_pct": 40.0,
+      "iv_was_capped": true,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 116.62,
+        "pct_5": 36.27,
+        "pct_25": 71.74,
+        "pct_75": 190.71,
+        "pct_95": 375.55
+      },
+      "upside_downside": {
+        "median_change_pct": -12.5,
+        "pct95_change_pct": 181.9,
+        "pct5_change_pct": -72.8
+      },
+      "p_itm_pct": 41.6,
+      "p_otm_pct": 58.4,
+      "p_100pct_return_pct": 23.6,
+      "expected_payoff_if_itm": 114.13,
+      "pv_expected_payoff": 105.32,
+      "expected_value_ev": 24.2,
+      "ev_positive": true,
+      "kelly_criterion_pct": 12.2,
+      "projected_option_value": 0.0,
+      "entry_gamma": 0.004793,
+      "entry_vega": 0.7048,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 184.48,
+          "pct_above_current": 38.5
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 190.93,
+          "pct_above_current": 43.3
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": 197.41,
+          "pct_above_current": 48.2
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "CVX",
+      "current_price": 209.73,
+      "strike": 210.0,
+      "expiry": "2029-01-19",
+      "days_to_expiry": 756,
+      "years_to_expiry": 2.071,
+      "current_premium": 32.6,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 28.15,
+      "implied_vol_used_pct": 28.15,
+      "iv_was_capped": false,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 207.81,
+        "pct_5": 91.35,
+        "pct_25": 147.63,
+        "pct_75": 293.75,
+        "pct_95": 473.26
+      },
+      "upside_downside": {
+        "median_change_pct": -0.9,
+        "pct95_change_pct": 125.7,
+        "pct5_change_pct": -56.4
+      },
+      "p_itm_pct": 49.0,
+      "p_otm_pct": 51.0,
+      "p_100pct_return_pct": 26.4,
+      "expected_payoff_if_itm": 118.08,
+      "pv_expected_payoff": 108.97,
+      "expected_value_ev": 36.77,
+      "ev_positive": true,
+      "kelly_criterion_pct": 17.5,
+      "projected_option_value": 1.44,
+      "entry_gamma": 0.004338,
+      "entry_vega": 1.1126,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 271.37,
+          "pct_above_current": 29.4
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 278.82,
+          "pct_above_current": 32.9
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": 286.0,
+          "pct_above_current": 36.4
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "GLW",
+      "current_price": 107.11,
+      "strike": 105.0,
+      "expiry": "2029-01-19",
+      "days_to_expiry": 756,
+      "years_to_expiry": 2.071,
+      "current_premium": 38.25,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 63.13,
+      "implied_vol_used_pct": 40.0,
+      "iv_was_capped": true,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 93.75,
+        "pct_5": 29.16,
+        "pct_25": 57.67,
+        "pct_75": 153.32,
+        "pct_95": 301.92
+      },
+      "upside_downside": {
+        "median_change_pct": -12.5,
+        "pct95_change_pct": 181.9,
+        "pct5_change_pct": -72.8
+      },
+      "p_itm_pct": 43.3,
+      "p_otm_pct": 56.7,
+      "p_100pct_return_pct": 23.6,
+      "expected_payoff_if_itm": 91.6,
+      "pv_expected_payoff": 84.53,
+      "expected_value_ev": 14.91,
+      "ev_positive": true,
+      "kelly_criterion_pct": 9.8,
+      "projected_option_value": 0.0,
+      "entry_gamma": 0.005815,
+      "entry_vega": 0.5527,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 148.96,
+          "pct_above_current": 39.1
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 153.77,
+          "pct_above_current": 43.6
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": 158.51,
+          "pct_above_current": 48.0
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "IRM",
+      "current_price": 115.56,
+      "strike": 115.0,
+      "expiry": "2029-01-19",
+      "days_to_expiry": 756,
+      "years_to_expiry": 2.071,
+      "current_premium": 23.6,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 38.08,
+      "implied_vol_used_pct": 38.08,
+      "iv_was_capped": false,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 103.5,
+        "pct_5": 34.05,
+        "pct_25": 65.17,
+        "pct_75": 165.3,
+        "pct_95": 315.11
+      },
+      "upside_downside": {
+        "median_change_pct": -10.4,
+        "pct95_change_pct": 172.7,
+        "pct5_change_pct": -70.5
+      },
+      "p_itm_pct": 43.4,
+      "p_otm_pct": 56.6,
+      "p_100pct_return_pct": 24.1,
+      "expected_payoff_if_itm": 93.25,
+      "pv_expected_payoff": 86.05,
+      "expected_value_ev": 23.99,
+      "ev_positive": true,
+      "kelly_criterion_pct": 14.5,
+      "projected_option_value": 0.0,
+      "entry_gamma": 0.005744,
+      "entry_vega": 0.605,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 158.71,
+          "pct_above_current": 37.3
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 163.86,
+          "pct_above_current": 41.8
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": 168.95,
+          "pct_above_current": 46.2
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "NXPI",
+      "current_price": 267.52,
+      "strike": 270.0,
+      "expiry": "2029-01-19",
+      "days_to_expiry": 756,
+      "years_to_expiry": 2.071,
+      "current_premium": 75.6,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 50.86,
+      "implied_vol_used_pct": 40.0,
+      "iv_was_capped": true,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 234.16,
+        "pct_5": 72.83,
+        "pct_25": 144.05,
+        "pct_75": 382.93,
+        "pct_95": 754.09
+      },
+      "upside_downside": {
+        "median_change_pct": -12.5,
+        "pct95_change_pct": 181.9,
+        "pct5_change_pct": -72.8
+      },
+      "p_itm_pct": 41.7,
+      "p_otm_pct": 58.3,
+      "p_100pct_return_pct": 23.6,
+      "expected_payoff_if_itm": 229.69,
+      "pv_expected_payoff": 211.95,
+      "expected_value_ev": 44.31,
+      "ev_positive": true,
+      "kelly_criterion_pct": 11.3,
+      "projected_option_value": 0.0,
+      "entry_gamma": 0.00238,
+      "entry_vega": 1.4113,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 370.61,
+          "pct_above_current": 38.5
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 383.45,
+          "pct_above_current": 43.3
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": 396.33,
+          "pct_above_current": 48.1
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "ETR",
+      "current_price": 106.73,
+      "strike": 105.0,
+      "expiry": "2028-01-21",
+      "days_to_expiry": 392,
+      "years_to_expiry": 1.074,
+      "current_premium": 11.2,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 27.96,
+      "implied_vol_used_pct": 27.96,
+      "iv_was_capped": false,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 105.66,
+        "pct_5": 58.45,
+        "pct_25": 82.79,
+        "pct_75": 135.43,
+        "pct_95": 192.14
+      },
+      "upside_downside": {
+        "median_change_pct": -1.0,
+        "pct95_change_pct": 80.0,
+        "pct5_change_pct": -45.2
+      },
+      "p_itm_pct": 50.6,
+      "p_otm_pct": 49.4,
+      "p_100pct_return_pct": null,
+      "expected_payoff_if_itm": 40.67,
+      "pv_expected_payoff": 39.01,
+      "expected_value_ev": 14.21,
+      "ev_positive": true,
+      "kelly_criterion_pct": 18.5,
+      "projected_option_value": 1.56,
+      "entry_gamma": 0.012154,
+      "entry_vega": 0.4158,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 131.62,
+          "pct_above_current": 23.3
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 135.08,
+          "pct_above_current": 26.6
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": null,
+          "pct_above_current": null
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "NFLX",
+      "current_price": 65.59,
+      "strike": 65.0,
+      "expiry": "2029-01-19",
+      "days_to_expiry": 756,
+      "years_to_expiry": 2.071,
+      "current_premium": 17.82,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 47.98,
+      "implied_vol_used_pct": 40.0,
+      "iv_was_capped": true,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 57.41,
+        "pct_5": 17.86,
+        "pct_25": 35.32,
+        "pct_75": 93.89,
+        "pct_95": 184.89
+      },
+      "upside_downside": {
+        "median_change_pct": -12.5,
+        "pct95_change_pct": 181.9,
+        "pct5_change_pct": -72.8
+      },
+      "p_itm_pct": 42.6,
+      "p_otm_pct": 57.4,
+      "p_100pct_return_pct": 23.6,
+      "expected_payoff_if_itm": 56.31,
+      "pv_expected_payoff": 51.96,
+      "expected_value_ev": 11.91,
+      "ev_positive": true,
+      "kelly_criterion_pct": 12.2,
+      "projected_option_value": 0.0,
+      "entry_gamma": 0.009578,
+      "entry_vega": 0.3414,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 91.09,
+          "pct_above_current": 38.9
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 94.1,
+          "pct_above_current": 43.5
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": 97.1,
+          "pct_above_current": 48.0
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "KDP",
+      "current_price": 33.41,
+      "strike": 32.0,
+      "expiry": "2029-01-19",
+      "days_to_expiry": 756,
+      "years_to_expiry": 2.071,
+      "current_premium": 6.85,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 37.0,
+      "implied_vol_used_pct": 37.0,
+      "iv_was_capped": false,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 30.3,
+        "pct_5": 10.29,
+        "pct_25": 19.33,
+        "pct_75": 47.75,
+        "pct_95": 89.37
+      },
+      "upside_downside": {
+        "median_change_pct": -9.3,
+        "pct95_change_pct": 167.5,
+        "pct5_change_pct": -69.2
+      },
+      "p_itm_pct": 46.2,
+      "p_otm_pct": 53.8,
+      "p_100pct_return_pct": 24.4,
+      "expected_payoff_if_itm": 25.99,
+      "pv_expected_payoff": 23.98,
+      "expected_value_ev": 7.39,
+      "ev_positive": true,
+      "kelly_criterion_pct": 16.0,
+      "projected_option_value": 0.04,
+      "entry_gamma": 0.019808,
+      "entry_vega": 0.1694,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 45.87,
+          "pct_above_current": 37.3
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 47.19,
+          "pct_above_current": 41.2
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": 48.47,
+          "pct_above_current": 45.1
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "UNP",
+      "current_price": 290.1,
+      "strike": 290.0,
+      "expiry": "2029-01-19",
+      "days_to_expiry": 756,
+      "years_to_expiry": 2.071,
+      "current_premium": 50.7,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 31.92,
+      "implied_vol_used_pct": 31.92,
+      "iv_was_capped": false,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 277.59,
+        "pct_5": 109.31,
+        "pct_25": 188.37,
+        "pct_75": 411.01,
+        "pct_95": 705.85
+      },
+      "upside_downside": {
+        "median_change_pct": -4.3,
+        "pct95_change_pct": 143.3,
+        "pct5_change_pct": -62.3
+      },
+      "p_itm_pct": 47.0,
+      "p_otm_pct": 53.0,
+      "p_100pct_return_pct": 25.8,
+      "expected_payoff_if_itm": 187.55,
+      "pv_expected_payoff": 173.06,
+      "expected_value_ev": 54.47,
+      "ev_positive": true,
+      "kelly_criterion_pct": 16.3,
+      "projected_option_value": 0.36,
+      "entry_gamma": 0.002757,
+      "entry_vega": 1.5342,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 384.26,
+          "pct_above_current": 32.5
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 395.55,
+          "pct_above_current": 36.3
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": 406.56,
+          "pct_above_current": 40.1
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "CHTR",
+      "current_price": 184.47,
+      "strike": 185.0,
+      "expiry": "2029-01-19",
+      "days_to_expiry": 756,
+      "years_to_expiry": 2.071,
+      "current_premium": 65.4,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 64.06,
+      "implied_vol_used_pct": 40.0,
+      "iv_was_capped": true,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 161.47,
+        "pct_5": 50.22,
+        "pct_25": 99.33,
+        "pct_75": 264.05,
+        "pct_95": 519.99
+      },
+      "upside_downside": {
+        "median_change_pct": -12.5,
+        "pct95_change_pct": 181.9,
+        "pct5_change_pct": -72.8
+      },
+      "p_itm_pct": 41.8,
+      "p_otm_pct": 58.2,
+      "p_100pct_return_pct": 23.6,
+      "expected_payoff_if_itm": 159.18,
+      "pv_expected_payoff": 146.89,
+      "expected_value_ev": 23.34,
+      "ev_positive": true,
+      "kelly_criterion_pct": 8.9,
+      "projected_option_value": 0.0,
+      "entry_gamma": 0.003436,
+      "entry_vega": 0.9687,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 255.76,
+          "pct_above_current": 38.6
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 264.5,
+          "pct_above_current": 43.4
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": 273.22,
+          "pct_above_current": 48.1
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "ABBV",
+      "current_price": 292.62,
+      "strike": 290.0,
+      "expiry": "2029-01-19",
+      "days_to_expiry": 756,
+      "years_to_expiry": 2.071,
+      "current_premium": 54.2,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 32.53,
+      "implied_vol_used_pct": 32.53,
+      "iv_was_capped": false,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 278.31,
+        "pct_5": 107.66,
+        "pct_25": 187.47,
+        "pct_75": 415.19,
+        "pct_95": 720.43
+      },
+      "upside_downside": {
+        "median_change_pct": -4.9,
+        "pct95_change_pct": 146.2,
+        "pct5_change_pct": -63.2
+      },
+      "p_itm_pct": 47.2,
+      "p_otm_pct": 52.8,
+      "p_100pct_return_pct": 25.5,
+      "expected_payoff_if_itm": 193.6,
+      "pv_expected_payoff": 178.65,
+      "expected_value_ev": 55.7,
+      "ev_positive": true,
+      "kelly_criterion_pct": 16.2,
+      "projected_option_value": 0.46,
+      "entry_gamma": 0.002661,
+      "entry_vega": 1.535,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 389.55,
+          "pct_above_current": 33.1
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 400.87,
+          "pct_above_current": 37.0
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": 411.83,
+          "pct_above_current": 40.7
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "FOXA",
+      "current_price": 74.13,
+      "strike": 75.0,
+      "expiry": "2029-01-19",
+      "days_to_expiry": 756,
+      "years_to_expiry": 2.071,
+      "current_premium": 16.68,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 44.34,
+      "implied_vol_used_pct": 40.0,
+      "iv_was_capped": true,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 64.89,
+        "pct_5": 20.18,
+        "pct_25": 39.92,
+        "pct_75": 106.11,
+        "pct_95": 208.96
+      },
+      "upside_downside": {
+        "median_change_pct": -12.5,
+        "pct95_change_pct": 181.9,
+        "pct5_change_pct": -72.8
+      },
+      "p_itm_pct": 41.7,
+      "p_otm_pct": 58.3,
+      "p_100pct_return_pct": 23.6,
+      "expected_payoff_if_itm": 63.46,
+      "pv_expected_payoff": 58.56,
+      "expected_value_ev": 14.7,
+      "ev_positive": true,
+      "kelly_criterion_pct": 13.2,
+      "projected_option_value": 0.0,
+      "entry_gamma": 0.008605,
+      "entry_vega": 0.3918,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 102.66,
+          "pct_above_current": 38.5
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 106.24,
+          "pct_above_current": 43.3
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": 109.84,
+          "pct_above_current": 48.2
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "TRGP",
+      "current_price": 316.52,
+      "strike": 320.0,
+      "expiry": "2027-12-17",
+      "days_to_expiry": 357,
+      "years_to_expiry": 0.978,
+      "current_premium": 43.15,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 37.19,
+      "implied_vol_used_pct": 37.19,
+      "iv_was_capped": false,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 301.28,
+        "pct_5": 135.52,
+        "pct_25": 220.67,
+        "pct_75": 405.64,
+        "pct_95": 631.14
+      },
+      "upside_downside": {
+        "median_change_pct": -4.8,
+        "pct95_change_pct": 99.4,
+        "pct5_change_pct": -57.2
+      },
+      "p_itm_pct": 44.4,
+      "p_otm_pct": 55.6,
+      "p_100pct_return_pct": null,
+      "expected_payoff_if_itm": 143.25,
+      "pv_expected_payoff": 137.91,
+      "expected_value_ev": 37.24,
+      "ev_positive": true,
+      "kelly_criterion_pct": 13.8,
+      "projected_option_value": 0.26,
+      "entry_gamma": 0.003315,
+      "entry_vega": 1.2081,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 406.33,
+          "pct_above_current": 28.4
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": null,
+          "pct_above_current": null
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": null,
+          "pct_above_current": null
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "CBOE",
+      "current_price": 373.37,
+      "strike": 370.0,
+      "expiry": "2029-01-19",
+      "days_to_expiry": 756,
+      "years_to_expiry": 2.071,
+      "current_premium": 89.65,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 42.7,
+      "implied_vol_used_pct": 40.0,
+      "iv_was_capped": true,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 326.81,
+        "pct_5": 101.65,
+        "pct_25": 201.04,
+        "pct_75": 534.44,
+        "pct_95": 1052.46
+      },
+      "upside_downside": {
+        "median_change_pct": -12.5,
+        "pct95_change_pct": 181.9,
+        "pct5_change_pct": -72.8
+      },
+      "p_itm_pct": 42.6,
+      "p_otm_pct": 57.4,
+      "p_100pct_return_pct": 23.6,
+      "expected_payoff_if_itm": 320.54,
+      "pv_expected_payoff": 295.79,
+      "expected_value_ev": 74.55,
+      "ev_positive": true,
+      "kelly_criterion_pct": 13.3,
+      "projected_option_value": 0.0,
+      "entry_gamma": 0.001682,
+      "entry_vega": 1.9432,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 518.5,
+          "pct_above_current": 38.9
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 535.69,
+          "pct_above_current": 43.5
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": 552.74,
+          "pct_above_current": 48.0
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "FTNT",
+      "current_price": 202.14,
+      "strike": 200.0,
+      "expiry": "2029-01-19",
+      "days_to_expiry": 756,
+      "years_to_expiry": 2.071,
+      "current_premium": 73.88,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 65.34,
+      "implied_vol_used_pct": 40.0,
+      "iv_was_capped": true,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 176.93,
+        "pct_5": 55.03,
+        "pct_25": 108.84,
+        "pct_75": 289.34,
+        "pct_95": 569.8
+      },
+      "upside_downside": {
+        "median_change_pct": -12.5,
+        "pct95_change_pct": 181.9,
+        "pct5_change_pct": -72.8
+      },
+      "p_itm_pct": 43.0,
+      "p_otm_pct": 57.0,
+      "p_100pct_return_pct": 23.6,
+      "expected_payoff_if_itm": 172.24,
+      "pv_expected_payoff": 158.94,
+      "expected_value_ev": 26.23,
+      "ev_positive": true,
+      "kelly_criterion_pct": 9.3,
+      "projected_option_value": 0.0,
+      "entry_gamma": 0.003104,
+      "entry_vega": 1.0507,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 280.77,
+          "pct_above_current": 38.9
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 290.05,
+          "pct_above_current": 43.5
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": 299.24,
+          "pct_above_current": 48.0
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "AEP",
+      "current_price": 126.73,
+      "strike": 125.0,
+      "expiry": "2029-01-19",
+      "days_to_expiry": 756,
+      "years_to_expiry": 2.071,
+      "current_premium": 17.25,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 25.18,
+      "implied_vol_used_pct": 25.18,
+      "iv_was_capped": false,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 128.68,
+        "pct_5": 61.69,
+        "pct_25": 94.77,
+        "pct_75": 175.38,
+        "pct_95": 268.68
+      },
+      "upside_downside": {
+        "median_change_pct": 1.5,
+        "pct95_change_pct": 112.0,
+        "pct5_change_pct": -51.3
+      },
+      "p_itm_pct": 51.9,
+      "p_otm_pct": 48.1,
+      "p_100pct_return_pct": 27.2,
+      "expected_payoff_if_itm": 64.01,
+      "pv_expected_payoff": 59.06,
+      "expected_value_ev": 22.36,
+      "ev_positive": true,
+      "kelly_criterion_pct": 19.5,
+      "projected_option_value": 3.92,
+      "entry_gamma": 0.007882,
+      "entry_vega": 0.6602,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 161.37,
+          "pct_above_current": 27.3
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 165.34,
+          "pct_above_current": 30.5
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": 169.11,
+          "pct_above_current": 33.4
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "DIS",
+      "current_price": 136.27,
+      "strike": 135.0,
+      "expiry": "2029-01-19",
+      "days_to_expiry": 756,
+      "years_to_expiry": 2.071,
+      "current_premium": 27.07,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 35.48,
+      "implied_vol_used_pct": 35.48,
+      "iv_was_capped": false,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 125.68,
+        "pct_5": 44.6,
+        "pct_25": 81.68,
+        "pct_75": 194.41,
+        "pct_95": 354.63
+      },
+      "upside_downside": {
+        "median_change_pct": -7.8,
+        "pct95_change_pct": 160.2,
+        "pct5_change_pct": -67.3
+      },
+      "p_itm_pct": 45.1,
+      "p_otm_pct": 54.9,
+      "p_100pct_return_pct": 24.7,
+      "expected_payoff_if_itm": 100.79,
+      "pv_expected_payoff": 93.01,
+      "expected_value_ev": 27.09,
+      "ev_positive": true,
+      "kelly_criterion_pct": 15.2,
+      "projected_option_value": 0.04,
+      "entry_gamma": 0.005225,
+      "entry_vega": 0.713,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 184.56,
+          "pct_above_current": 35.4
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 190.21,
+          "pct_above_current": 39.6
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": 195.74,
+          "pct_above_current": 43.6
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "NUE",
+      "current_price": 275.76,
+      "strike": 280.0,
+      "expiry": "2029-01-19",
+      "days_to_expiry": 756,
+      "years_to_expiry": 2.071,
+      "current_premium": 68.85,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 46.44,
+      "implied_vol_used_pct": 40.0,
+      "iv_was_capped": true,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 241.37,
+        "pct_5": 75.07,
+        "pct_25": 148.48,
+        "pct_75": 394.72,
+        "pct_95": 777.32
+      },
+      "upside_downside": {
+        "median_change_pct": -12.5,
+        "pct95_change_pct": 181.9,
+        "pct5_change_pct": -72.8
+      },
+      "p_itm_pct": 41.4,
+      "p_otm_pct": 58.6,
+      "p_100pct_return_pct": 23.6,
+      "expected_payoff_if_itm": 236.79,
+      "pv_expected_payoff": 218.5,
+      "expected_value_ev": 50.11,
+      "ev_positive": true,
+      "kelly_criterion_pct": 12.2,
+      "projected_option_value": 0.0,
+      "entry_gamma": 0.002319,
+      "entry_vega": 1.461,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 381.72,
+          "pct_above_current": 38.4
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 395.13,
+          "pct_above_current": 43.3
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": 408.65,
+          "pct_above_current": 48.2
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "BIIB",
+      "current_price": 304.43,
+      "strike": 300.0,
+      "expiry": "2029-01-19",
+      "days_to_expiry": 756,
+      "years_to_expiry": 2.071,
+      "current_premium": 80.2,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 48.26,
+      "implied_vol_used_pct": 40.0,
+      "iv_was_capped": true,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 266.47,
+        "pct_5": 82.88,
+        "pct_25": 163.92,
+        "pct_75": 435.76,
+        "pct_95": 858.13
+      },
+      "upside_downside": {
+        "median_change_pct": -12.5,
+        "pct95_change_pct": 181.9,
+        "pct5_change_pct": -72.8
+      },
+      "p_itm_pct": 43.0,
+      "p_otm_pct": 57.0,
+      "p_100pct_return_pct": 23.6,
+      "expected_payoff_if_itm": 260.6,
+      "pv_expected_payoff": 240.48,
+      "expected_value_ev": 57.69,
+      "ev_positive": true,
+      "kelly_criterion_pct": 12.7,
+      "projected_option_value": 0.01,
+      "entry_gamma": 0.002055,
+      "entry_vega": 1.5775,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 423.08,
+          "pct_above_current": 39.0
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 436.92,
+          "pct_above_current": 43.5
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": 450.59,
+          "pct_above_current": 48.0
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "AJG",
+      "current_price": 286.67,
+      "strike": 290.0,
+      "expiry": "2027-09-17",
+      "days_to_expiry": 266,
+      "years_to_expiry": 0.729,
+      "current_premium": 30.45,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 34.41,
+      "implied_vol_used_pct": 34.41,
+      "iv_was_capped": false,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 279.35,
+        "pct_5": 153.38,
+        "pct_25": 214.31,
+        "pct_75": 355.92,
+        "pct_95": 515.0
+      },
+      "upside_downside": {
+        "median_change_pct": -2.6,
+        "pct95_change_pct": 79.7,
+        "pct5_change_pct": -46.5
+      },
+      "p_itm_pct": 45.5,
+      "p_otm_pct": 54.5,
+      "p_100pct_return_pct": null,
+      "expected_payoff_if_itm": 102.94,
+      "pv_expected_payoff": 100.07,
+      "expected_value_ev": 28.94,
+      "ev_positive": true,
+      "kelly_criterion_pct": 14.7,
+      "projected_option_value": 0.7,
+      "entry_gamma": 0.00464,
+      "entry_vega": 0.9562,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 356.33,
+          "pct_above_current": 24.3
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": null,
+          "pct_above_current": null
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": null,
+          "pct_above_current": null
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "ABNB",
+      "current_price": 184.62,
+      "strike": 185.0,
+      "expiry": "2029-01-19",
+      "days_to_expiry": 756,
+      "years_to_expiry": 2.071,
+      "current_premium": 48.62,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 48.51,
+      "implied_vol_used_pct": 40.0,
+      "iv_was_capped": true,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 161.6,
+        "pct_5": 50.26,
+        "pct_25": 99.41,
+        "pct_75": 264.26,
+        "pct_95": 520.41
+      },
+      "upside_downside": {
+        "median_change_pct": -12.5,
+        "pct95_change_pct": 181.9,
+        "pct5_change_pct": -72.8
+      },
+      "p_itm_pct": 41.8,
+      "p_otm_pct": 58.2,
+      "p_100pct_return_pct": 23.6,
+      "expected_payoff_if_itm": 159.46,
+      "pv_expected_payoff": 147.15,
+      "expected_value_ev": 33.21,
+      "ev_positive": true,
+      "kelly_criterion_pct": 12.0,
+      "projected_option_value": 0.0,
+      "entry_gamma": 0.003431,
+      "entry_vega": 0.9689,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 256.0,
+          "pct_above_current": 38.7
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 264.72,
+          "pct_above_current": 43.4
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": 273.43,
+          "pct_above_current": 48.1
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "INTU",
+      "current_price": 284.41,
+      "strike": 280.0,
+      "expiry": "2029-01-19",
+      "days_to_expiry": 756,
+      "years_to_expiry": 2.071,
+      "current_premium": 85.5,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 52.58,
+      "implied_vol_used_pct": 40.0,
+      "iv_was_capped": true,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 248.94,
+        "pct_5": 77.43,
+        "pct_25": 153.14,
+        "pct_75": 407.1,
+        "pct_95": 801.7
+      },
+      "upside_downside": {
+        "median_change_pct": -12.5,
+        "pct95_change_pct": 181.9,
+        "pct5_change_pct": -72.8
+      },
+      "p_itm_pct": 43.0,
+      "p_otm_pct": 57.0,
+      "p_100pct_return_pct": 23.6,
+      "expected_payoff_if_itm": 243.73,
+      "pv_expected_payoff": 224.91,
+      "expected_value_ev": 47.98,
+      "ev_positive": true,
+      "kelly_criterion_pct": 11.5,
+      "projected_option_value": 0.01,
+      "entry_gamma": 0.002197,
+      "entry_vega": 1.4726,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 395.3,
+          "pct_above_current": 39.0
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 408.21,
+          "pct_above_current": 43.5
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": 420.96,
+          "pct_above_current": 48.0
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "OKE",
+      "current_price": 94.9,
+      "strike": 95.0,
+      "expiry": "2029-01-19",
+      "days_to_expiry": 756,
+      "years_to_expiry": 2.071,
+      "current_premium": 14.1,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 27.94,
+      "implied_vol_used_pct": 27.94,
+      "iv_was_capped": false,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 94.2,
+        "pct_5": 41.67,
+        "pct_25": 67.09,
+        "pct_75": 132.82,
+        "pct_95": 213.22
+      },
+      "upside_downside": {
+        "median_change_pct": -0.7,
+        "pct95_change_pct": 124.7,
+        "pct5_change_pct": -56.1
+      },
+      "p_itm_pct": 49.3,
+      "p_otm_pct": 50.7,
+      "p_100pct_return_pct": 26.4,
+      "expected_payoff_if_itm": 52.84,
+      "pv_expected_payoff": 48.76,
+      "expected_value_ev": 16.89,
+      "ev_positive": true,
+      "kelly_criterion_pct": 17.9,
+      "projected_option_value": 0.72,
+      "entry_gamma": 0.009657,
+      "entry_vega": 0.5033,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 122.64,
+          "pct_above_current": 29.2
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 125.99,
+          "pct_above_current": 32.8
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": 129.21,
+          "pct_above_current": 36.2
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "NDAQ",
+      "current_price": 115.11,
+      "strike": 115.0,
+      "expiry": "2029-01-19",
+      "days_to_expiry": 756,
+      "years_to_expiry": 2.071,
+      "current_premium": 22.0,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 36.63,
+      "implied_vol_used_pct": 36.63,
+      "iv_was_capped": false,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 104.82,
+        "pct_5": 35.97,
+        "pct_25": 67.18,
+        "pct_75": 164.46,
+        "pct_95": 305.89
+      },
+      "upside_downside": {
+        "median_change_pct": -8.9,
+        "pct95_change_pct": 165.7,
+        "pct5_change_pct": -68.7
+      },
+      "p_itm_pct": 43.9,
+      "p_otm_pct": 56.1,
+      "p_100pct_return_pct": 24.4,
+      "expected_payoff_if_itm": 88.66,
+      "pv_expected_payoff": 81.81,
+      "expected_value_ev": 23.57,
+      "ev_positive": true,
+      "kelly_criterion_pct": 15.0,
+      "projected_option_value": 0.01,
+      "entry_gamma": 0.006025,
+      "entry_vega": 0.6057,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 156.73,
+          "pct_above_current": 36.2
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 161.73,
+          "pct_above_current": 40.5
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": 166.68,
+          "pct_above_current": 44.8
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "AME",
+      "current_price": 241.45,
+      "strike": 240.0,
+      "expiry": "2029-01-19",
+      "days_to_expiry": 756,
+      "years_to_expiry": 2.071,
+      "current_premium": 41.6,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 31.1,
+      "implied_vol_used_pct": 31.1,
+      "iv_was_capped": false,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 232.88,
+        "pct_5": 93.93,
+        "pct_25": 159.62,
+        "pct_75": 341.36,
+        "pct_95": 578.14
+      },
+      "upside_downside": {
+        "median_change_pct": -3.5,
+        "pct95_change_pct": 139.4,
+        "pct5_change_pct": -61.1
+      },
+      "p_itm_pct": 47.8,
+      "p_otm_pct": 52.2,
+      "p_100pct_return_pct": 25.9,
+      "expected_payoff_if_itm": 151.86,
+      "pv_expected_payoff": 140.14,
+      "expected_value_ev": 45.27,
+      "ev_positive": true,
+      "kelly_criterion_pct": 16.8,
+      "projected_option_value": 0.67,
+      "entry_gamma": 0.003384,
+      "entry_vega": 1.2709,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 318.54,
+          "pct_above_current": 31.9
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 327.62,
+          "pct_above_current": 35.7
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": 336.4,
+          "pct_above_current": 39.3
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "TEL",
+      "current_price": 220.36,
+      "strike": 220.0,
+      "expiry": "2029-01-19",
+      "days_to_expiry": 756,
+      "years_to_expiry": 2.071,
+      "current_premium": 50.15,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 41.4,
+      "implied_vol_used_pct": 40.0,
+      "iv_was_capped": true,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 192.88,
+        "pct_5": 59.99,
+        "pct_25": 118.65,
+        "pct_75": 315.42,
+        "pct_95": 621.16
+      },
+      "upside_downside": {
+        "median_change_pct": -12.5,
+        "pct95_change_pct": 181.9,
+        "pct5_change_pct": -72.8
+      },
+      "p_itm_pct": 42.2,
+      "p_otm_pct": 57.8,
+      "p_100pct_return_pct": 23.6,
+      "expected_payoff_if_itm": 189.34,
+      "pv_expected_payoff": 174.72,
+      "expected_value_ev": 44.74,
+      "ev_positive": true,
+      "kelly_criterion_pct": 13.4,
+      "projected_option_value": 0.0,
+      "entry_gamma": 0.002867,
+      "entry_vega": 1.1533,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 305.71,
+          "pct_above_current": 38.7
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 316.03,
+          "pct_above_current": 43.4
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": 326.31,
+          "pct_above_current": 48.1
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "MA",
+      "current_price": 685.49,
+      "strike": 680.0,
+      "expiry": "2029-01-19",
+      "days_to_expiry": 756,
+      "years_to_expiry": 2.071,
+      "current_premium": 130.75,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 33.64,
+      "implied_vol_used_pct": 33.64,
+      "iv_was_capped": false,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 644.66,
+        "pct_5": 241.42,
+        "pct_25": 428.42,
+        "pct_75": 974.92,
+        "pct_95": 1723.79
+      },
+      "upside_downside": {
+        "median_change_pct": -6.0,
+        "pct95_change_pct": 151.5,
+        "pct5_change_pct": -64.8
+      },
+      "p_itm_pct": 45.9,
+      "p_otm_pct": 54.1,
+      "p_100pct_return_pct": 25.2,
+      "expected_payoff_if_itm": 477.59,
+      "pv_expected_payoff": 440.71,
+      "expected_value_ev": 131.55,
+      "ev_positive": true,
+      "kelly_criterion_pct": 15.5,
+      "projected_option_value": 0.55,
+      "entry_gamma": 0.001098,
+      "entry_vega": 3.5964,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 918.4,
+          "pct_above_current": 34.0
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 945.71,
+          "pct_above_current": 38.0
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": 972.28,
+          "pct_above_current": 41.8
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "FE",
+      "current_price": 45.8,
+      "strike": 45.0,
+      "expiry": "2028-01-21",
+      "days_to_expiry": 392,
+      "years_to_expiry": 1.074,
+      "current_premium": 4.2,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 26.62,
+      "implied_vol_used_pct": 26.62,
+      "iv_was_capped": false,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 45.62,
+        "pct_5": 25.96,
+        "pct_25": 36.16,
+        "pct_75": 57.78,
+        "pct_95": 80.61
+      },
+      "upside_downside": {
+        "median_change_pct": -0.4,
+        "pct95_change_pct": 76.0,
+        "pct5_change_pct": -43.3
+      },
+      "p_itm_pct": 51.5,
+      "p_otm_pct": 48.5,
+      "p_100pct_return_pct": null,
+      "expected_payoff_if_itm": 16.56,
+      "pv_expected_payoff": 15.88,
+      "expected_value_ev": 6.14,
+      "ev_positive": true,
+      "kelly_criterion_pct": 19.6,
+      "projected_option_value": 0.87,
+      "entry_gamma": 0.029669,
+      "entry_vega": 0.1779,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 56.07,
+          "pct_above_current": 22.4
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 57.49,
+          "pct_above_current": 25.5
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": null,
+          "pct_above_current": null
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "TPR",
+      "current_price": 129.87,
+      "strike": 130.0,
+      "expiry": "2029-01-19",
+      "days_to_expiry": 756,
+      "years_to_expiry": 2.071,
+      "current_premium": 33.05,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 46.9,
+      "implied_vol_used_pct": 40.0,
+      "iv_was_capped": true,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 113.67,
+        "pct_5": 35.36,
+        "pct_25": 69.93,
+        "pct_75": 185.9,
+        "pct_95": 366.08
+      },
+      "upside_downside": {
+        "median_change_pct": -12.5,
+        "pct95_change_pct": 181.9,
+        "pct5_change_pct": -72.8
+      },
+      "p_itm_pct": 41.9,
+      "p_otm_pct": 58.1,
+      "p_100pct_return_pct": 23.6,
+      "expected_payoff_if_itm": 112.04,
+      "pv_expected_payoff": 103.39,
+      "expected_value_ev": 24.12,
+      "ev_positive": true,
+      "kelly_criterion_pct": 12.4,
+      "projected_option_value": 0.0,
+      "entry_gamma": 0.004874,
+      "entry_vega": 0.6811,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 180.11,
+          "pct_above_current": 38.7
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 186.23,
+          "pct_above_current": 43.4
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": 192.33,
+          "pct_above_current": 48.1
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "ODFL",
+      "current_price": 172.2,
+      "strike": 170.0,
+      "expiry": "2027-07-16",
+      "days_to_expiry": 203,
+      "years_to_expiry": 0.556,
+      "current_premium": 22.25,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 47.83,
+      "implied_vol_used_pct": 47.83,
+      "iv_was_capped": false,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 162.69,
+        "pct_5": 77.71,
+        "pct_25": 120.33,
+        "pct_75": 215.95,
+        "pct_95": 326.64
+      },
+      "upside_downside": {
+        "median_change_pct": -5.5,
+        "pct95_change_pct": 89.7,
+        "pct5_change_pct": -54.9
+      },
+      "p_itm_pct": 46.6,
+      "p_otm_pct": 53.4,
+      "p_100pct_return_pct": null,
+      "expected_payoff_if_itm": 73.17,
+      "pv_expected_payoff": 71.6,
+      "expected_value_ev": 21.49,
+      "ev_positive": true,
+      "kelly_criterion_pct": 15.2,
+      "projected_option_value": 0.78,
+      "entry_gamma": 0.006254,
+      "entry_vega": 0.4933,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 223.55,
+          "pct_above_current": 29.8
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": null,
+          "pct_above_current": null
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": null,
+          "pct_above_current": null
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "CAT",
+      "current_price": 588.78,
+      "strike": 580.0,
+      "expiry": "2029-01-19",
+      "days_to_expiry": 756,
+      "years_to_expiry": 2.071,
+      "current_premium": 158.32,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 47.47,
+      "implied_vol_used_pct": 40.0,
+      "iv_was_capped": true,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 515.36,
+        "pct_5": 160.29,
+        "pct_25": 317.03,
+        "pct_75": 842.78,
+        "pct_95": 1659.67
+      },
+      "upside_downside": {
+        "median_change_pct": -12.5,
+        "pct95_change_pct": 181.9,
+        "pct5_change_pct": -72.8
+      },
+      "p_itm_pct": 43.0,
+      "p_otm_pct": 57.0,
+      "p_100pct_return_pct": 23.6,
+      "expected_payoff_if_itm": 504.22,
+      "pv_expected_payoff": 465.29,
+      "expected_value_ev": 109.83,
+      "ev_positive": true,
+      "kelly_criterion_pct": 12.6,
+      "projected_option_value": 0.01,
+      "entry_gamma": 0.001062,
+      "entry_vega": 3.0501,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 818.29,
+          "pct_above_current": 39.0
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 845.05,
+          "pct_above_current": 43.5
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": 871.46,
+          "pct_above_current": 48.0
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "ICE",
+      "current_price": 181.88,
+      "strike": 180.0,
+      "expiry": "2029-01-19",
+      "days_to_expiry": 756,
+      "years_to_expiry": 2.071,
+      "current_premium": 34.25,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 34.04,
+      "implied_vol_used_pct": 34.04,
+      "iv_was_capped": false,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 170.34,
+        "pct_5": 63.05,
+        "pct_25": 112.65,
+        "pct_75": 258.87,
+        "pct_95": 460.83
+      },
+      "upside_downside": {
+        "median_change_pct": -6.3,
+        "pct95_change_pct": 153.4,
+        "pct5_change_pct": -65.3
+      },
+      "p_itm_pct": 45.9,
+      "p_otm_pct": 54.1,
+      "p_100pct_return_pct": 25.0,
+      "expected_payoff_if_itm": 128.28,
+      "pv_expected_payoff": 118.38,
+      "expected_value_ev": 35.8,
+      "ev_positive": true,
+      "kelly_criterion_pct": 15.7,
+      "projected_option_value": 0.14,
+      "entry_gamma": 0.004082,
+      "entry_vega": 0.952,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 244.34,
+          "pct_above_current": 34.3
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 251.61,
+          "pct_above_current": 38.3
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": 258.69,
+          "pct_above_current": 42.2
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "DHR",
+      "current_price": 239.49,
+      "strike": 240.0,
+      "expiry": "2029-01-19",
+      "days_to_expiry": 756,
+      "years_to_expiry": 2.071,
+      "current_premium": 52.15,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 39.77,
+      "implied_vol_used_pct": 39.77,
+      "iv_was_capped": false,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 210.21,
+        "pct_5": 65.82,
+        "pct_25": 129.68,
+        "pct_75": 342.8,
+        "pct_95": 672.44
+      },
+      "upside_downside": {
+        "median_change_pct": -12.2,
+        "pct95_change_pct": 180.8,
+        "pct5_change_pct": -72.5
+      },
+      "p_itm_pct": 42.1,
+      "p_otm_pct": 57.9,
+      "p_100pct_return_pct": 23.6,
+      "expected_payoff_if_itm": 204.42,
+      "pv_expected_payoff": 188.64,
+      "expected_value_ev": 49.22,
+      "ev_positive": true,
+      "kelly_criterion_pct": 13.7,
+      "projected_option_value": 0.0,
+      "entry_gamma": 0.002661,
+      "entry_vega": 1.2574,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 331.67,
+          "pct_above_current": 38.5
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 342.93,
+          "pct_above_current": 43.2
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": 354.16,
+          "pct_above_current": 47.9
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "FAST",
+      "current_price": 52.43,
+      "strike": 52.5,
+      "expiry": "2029-01-19",
+      "days_to_expiry": 756,
+      "years_to_expiry": 2.071,
+      "current_premium": 10.0,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 39.79,
+      "implied_vol_used_pct": 39.79,
+      "iv_was_capped": false,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 46.01,
+        "pct_5": 14.4,
+        "pct_25": 28.38,
+        "pct_75": 75.05,
+        "pct_95": 147.26
+      },
+      "upside_downside": {
+        "median_change_pct": -12.2,
+        "pct95_change_pct": 180.9,
+        "pct5_change_pct": -72.5
+      },
+      "p_itm_pct": 42.1,
+      "p_otm_pct": 57.9,
+      "p_100pct_return_pct": 23.6,
+      "expected_payoff_if_itm": 44.81,
+      "pv_expected_payoff": 41.35,
+      "expected_value_ev": 11.62,
+      "ev_positive": true,
+      "kelly_criterion_pct": 14.6,
+      "projected_option_value": 0.0,
+      "entry_gamma": 0.012143,
+      "entry_vega": 0.2751,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 72.62,
+          "pct_above_current": 38.5
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 75.09,
+          "pct_above_current": 43.2
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": 77.54,
+          "pct_above_current": 47.9
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "KMI",
+      "current_price": 34.06,
+      "strike": 35.0,
+      "expiry": "2029-01-19",
+      "days_to_expiry": 756,
+      "years_to_expiry": 2.071,
+      "current_premium": 4.43,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 25.88,
+      "implied_vol_used_pct": 25.88,
+      "iv_was_capped": false,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 34.39,
+        "pct_5": 16.16,
+        "pct_25": 25.12,
+        "pct_75": 47.28,
+        "pct_95": 73.3
+      },
+      "upside_downside": {
+        "median_change_pct": 1.0,
+        "pct95_change_pct": 115.2,
+        "pct5_change_pct": -52.6
+      },
+      "p_itm_pct": 48.4,
+      "p_otm_pct": 51.6,
+      "p_100pct_return_pct": 27.0,
+      "expected_payoff_if_itm": 17.35,
+      "pv_expected_payoff": 16.01,
+      "expected_value_ev": 5.46,
+      "ev_positive": true,
+      "kelly_criterion_pct": 17.6,
+      "projected_option_value": 0.14,
+      "entry_gamma": 0.029792,
+      "entry_vega": 0.1853,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 43.23,
+          "pct_above_current": 26.9
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 44.45,
+          "pct_above_current": 30.5
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": 45.66,
+          "pct_above_current": 34.1
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "ON",
+      "current_price": 68.99,
+      "strike": 70.0,
+      "expiry": "2029-01-19",
+      "days_to_expiry": 756,
+      "years_to_expiry": 2.071,
+      "current_premium": 24.6,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 65.17,
+      "implied_vol_used_pct": 40.0,
+      "iv_was_capped": true,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 60.39,
+        "pct_5": 18.78,
+        "pct_25": 37.15,
+        "pct_75": 98.75,
+        "pct_95": 194.47
+      },
+      "upside_downside": {
+        "median_change_pct": -12.5,
+        "pct95_change_pct": 181.9,
+        "pct5_change_pct": -72.8
+      },
+      "p_itm_pct": 41.4,
+      "p_otm_pct": 58.6,
+      "p_100pct_return_pct": 23.6,
+      "expected_payoff_if_itm": 59.29,
+      "pv_expected_payoff": 54.71,
+      "expected_value_ev": 8.24,
+      "ev_positive": true,
+      "kelly_criterion_pct": 8.5,
+      "projected_option_value": 0.0,
+      "entry_gamma": 0.009265,
+      "entry_vega": 0.3653,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 95.5,
+          "pct_above_current": 38.4
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 98.86,
+          "pct_above_current": 43.3
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": 102.23,
+          "pct_above_current": 48.2
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "CME",
+      "current_price": 321.96,
+      "strike": 320.0,
+      "expiry": "2029-01-19",
+      "days_to_expiry": 756,
+      "years_to_expiry": 2.071,
+      "current_premium": 48.55,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 26.78,
+      "implied_vol_used_pct": 26.78,
+      "iv_was_capped": false,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 322.73,
+        "pct_5": 147.67,
+        "pct_25": 233.12,
+        "pct_75": 448.59,
+        "pct_95": 706.14
+      },
+      "upside_downside": {
+        "median_change_pct": 0.2,
+        "pct95_change_pct": 119.3,
+        "pct5_change_pct": -54.1
+      },
+      "p_itm_pct": 50.4,
+      "p_otm_pct": 49.6,
+      "p_100pct_return_pct": 26.6,
+      "expected_payoff_if_itm": 172.3,
+      "pv_expected_payoff": 158.99,
+      "expected_value_ev": 56.05,
+      "ev_positive": true,
+      "kelly_criterion_pct": 18.2,
+      "projected_option_value": 5.05,
+      "entry_gamma": 0.002947,
+      "entry_vega": 1.6946,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 413.56,
+          "pct_above_current": 28.5
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 424.35,
+          "pct_above_current": 31.8
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": 434.67,
+          "pct_above_current": 35.0
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "TT",
+      "current_price": 397.33,
+      "strike": 400.0,
+      "expiry": "2027-12-17",
+      "days_to_expiry": 357,
+      "years_to_expiry": 0.978,
+      "current_premium": 57.45,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 38.78,
+      "implied_vol_used_pct": 38.78,
+      "iv_was_capped": false,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 374.88,
+        "pct_5": 162.96,
+        "pct_25": 270.94,
+        "pct_75": 511.19,
+        "pct_95": 810.53
+      },
+      "upside_downside": {
+        "median_change_pct": -5.6,
+        "pct95_change_pct": 104.0,
+        "pct5_change_pct": -59.0
+      },
+      "p_itm_pct": 44.2,
+      "p_otm_pct": 55.8,
+      "p_100pct_return_pct": null,
+      "expected_payoff_if_itm": 188.97,
+      "pv_expected_payoff": 181.93,
+      "expected_value_ev": 48.36,
+      "ev_positive": true,
+      "kelly_criterion_pct": 13.6,
+      "projected_option_value": 0.3,
+      "entry_gamma": 0.002522,
+      "entry_vega": 1.5102,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 514.41,
+          "pct_above_current": 29.5
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": null,
+          "pct_above_current": null
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": null,
+          "pct_above_current": null
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "AMGN",
+      "current_price": 476.44,
+      "strike": 480.0,
+      "expiry": "2029-01-19",
+      "days_to_expiry": 756,
+      "years_to_expiry": 2.071,
+      "current_premium": 95.58,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 36.99,
+      "implied_vol_used_pct": 36.99,
+      "iv_was_capped": false,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 432.09,
+        "pct_5": 146.74,
+        "pct_25": 275.71,
+        "pct_75": 680.93,
+        "pct_95": 1274.28
+      },
+      "upside_downside": {
+        "median_change_pct": -9.3,
+        "pct95_change_pct": 167.5,
+        "pct5_change_pct": -69.2
+      },
+      "p_itm_pct": 43.3,
+      "p_otm_pct": 56.7,
+      "p_100pct_return_pct": 24.4,
+      "expected_payoff_if_itm": 370.86,
+      "pv_expected_payoff": 342.22,
+      "expected_value_ev": 93.99,
+      "ev_positive": true,
+      "kelly_criterion_pct": 14.3,
+      "projected_option_value": 0.01,
+      "entry_gamma": 0.00145,
+      "entry_vega": 2.522,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 649.23,
+          "pct_above_current": 36.3
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 670.56,
+          "pct_above_current": 40.7
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": 691.75,
+          "pct_above_current": 45.2
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "RTX",
+      "current_price": 211.38,
+      "strike": 210.0,
+      "expiry": "2029-01-19",
+      "days_to_expiry": 756,
+      "years_to_expiry": 2.071,
+      "current_premium": 40.02,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 34.08,
+      "implied_vol_used_pct": 34.08,
+      "iv_was_capped": false,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 197.88,
+        "pct_5": 73.16,
+        "pct_25": 130.81,
+        "pct_75": 300.88,
+        "pct_95": 535.98
+      },
+      "upside_downside": {
+        "median_change_pct": -6.4,
+        "pct95_change_pct": 153.6,
+        "pct5_change_pct": -65.4
+      },
+      "p_itm_pct": 45.8,
+      "p_otm_pct": 54.2,
+      "p_100pct_return_pct": 25.0,
+      "expected_payoff_if_itm": 148.74,
+      "pv_expected_payoff": 137.25,
+      "expected_value_ev": 41.17,
+      "ev_positive": true,
+      "kelly_criterion_pct": 15.6,
+      "projected_option_value": 0.12,
+      "entry_gamma": 0.003519,
+      "entry_vega": 1.11,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 283.86,
+          "pct_above_current": 34.3
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 292.41,
+          "pct_above_current": 38.3
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": 300.74,
+          "pct_above_current": 42.3
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "ROST",
+      "current_price": 193.74,
+      "strike": 195.0,
+      "expiry": "2029-01-19",
+      "days_to_expiry": 756,
+      "years_to_expiry": 2.071,
+      "current_premium": 43.85,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 41.92,
+      "implied_vol_used_pct": 40.0,
+      "iv_was_capped": true,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 169.58,
+        "pct_5": 52.75,
+        "pct_25": 104.32,
+        "pct_75": 277.32,
+        "pct_95": 546.12
+      },
+      "upside_downside": {
+        "median_change_pct": -12.5,
+        "pct95_change_pct": 181.9,
+        "pct5_change_pct": -72.8
+      },
+      "p_itm_pct": 41.7,
+      "p_otm_pct": 58.3,
+      "p_100pct_return_pct": 23.6,
+      "expected_payoff_if_itm": 166.88,
+      "pv_expected_payoff": 153.99,
+      "expected_value_ev": 38.65,
+      "ev_positive": true,
+      "kelly_criterion_pct": 13.2,
+      "projected_option_value": 0.0,
+      "entry_gamma": 0.00328,
+      "entry_vega": 1.0201,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 268.49,
+          "pct_above_current": 38.6
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": 277.74,
+          "pct_above_current": 43.4
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": 286.99,
+          "pct_above_current": 48.1
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "FOX",
+      "current_price": 66.17,
+      "strike": 80.0,
+      "expiry": "2027-07-16",
+      "days_to_expiry": 203,
+      "years_to_expiry": 0.556,
+      "current_premium": 2.5,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 37.42,
+      "implied_vol_used_pct": 37.42,
+      "iv_was_capped": false,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 64.73,
+        "pct_5": 36.32,
+        "pct_25": 51.13,
+        "pct_75": 80.79,
+        "pct_95": 111.67
+      },
+      "upside_downside": {
+        "median_change_pct": -2.2,
+        "pct95_change_pct": 68.8,
+        "pct5_change_pct": -45.1
+      },
+      "p_itm_pct": 26.2,
+      "p_otm_pct": 73.8,
+      "p_100pct_return_pct": null,
+      "expected_payoff_if_itm": 19.62,
+      "pv_expected_payoff": 19.21,
+      "expected_value_ev": 3.19,
+      "ev_positive": true,
+      "kelly_criterion_pct": 8.4,
+      "projected_option_value": 0.0,
+      "entry_gamma": 0.019406,
+      "entry_vega": 0.1768,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 85.64,
+          "pct_above_current": 29.4
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": null,
+          "pct_above_current": null
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": null,
+          "pct_above_current": null
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "symbol": "DGX",
+      "current_price": 271.21,
+      "strike": 230.0,
+      "expiry": "2027-08-20",
+      "days_to_expiry": 238,
+      "years_to_expiry": 0.652,
+      "current_premium": 52.65,
+      "div_yield_pct": 0.0,
+      "implied_vol_raw_pct": 35.83,
+      "implied_vol_used_pct": 35.83,
+      "iv_was_capped": false,
+      "iv_data_corrected": false,
+      "historical_mu_pct": 3.88,
+      "calibrated_drift_pct": 3.88,
+      "n_simulations": 1000,
+      "projected_prices": {
+        "median": 266.32,
+        "pct_5": 141.77,
+        "pct_25": 203.55,
+        "pct_75": 340.7,
+        "pct_95": 475.6
+      },
+      "upside_downside": {
+        "median_change_pct": -1.8,
+        "pct95_change_pct": 75.4,
+        "pct5_change_pct": -47.7
+      },
+      "p_itm_pct": 65.0,
+      "p_otm_pct": 35.0,
+      "p_100pct_return_pct": null,
+      "expected_payoff_if_itm": 103.94,
+      "pv_expected_payoff": 101.35,
+      "expected_value_ev": 47.45,
+      "ev_positive": true,
+      "kelly_criterion_pct": 23.6,
+      "projected_option_value": 36.41,
+      "entry_gamma": 0.003687,
+      "entry_vega": 0.6335,
+      "return_checkpoints": [
+        {
+          "months_elapsed": 6,
+          "stock_price_for_100pct_return": 344.32,
+          "pct_above_current": 27.0
+        },
+        {
+          "months_elapsed": 12,
+          "stock_price_for_100pct_return": null,
+          "pct_above_current": null
+        },
+        {
+          "months_elapsed": 18,
+          "stock_price_for_100pct_return": null,
+          "pct_above_current": null
+        }
+      ],
+      "status": "ok"
+    }
+  ]
+}
